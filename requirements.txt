@@ -1,0 +1,7 @@
+django
+python-dotenv
+langchain
+langchain-openai
+langgraph
+langchain_community
+djangorestframework
