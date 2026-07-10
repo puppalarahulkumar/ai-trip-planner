@@ -3,7 +3,7 @@ from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework import status
 from api.serializers import MapsSerializer
-from agents.maps_agent import MapsAgent  # Ensure MapsAgent is imported
+from agents.master_agent import MapsAgent  # Ensure MapsAgent is imported
 # Ensure MapsSerializer and MapsAgent are imported
 
 class MapsView(APIView):
@@ -30,7 +30,7 @@ class MapsView(APIView):
             inputs = {"messages": [("user", user_message)]}
         else:
             inputs = {"messages": []}
-        # 4. Pass BOTH the data and the config to invoke
+        print(inputs)
         ai = agent.app.invoke(inputs, config=config)
         
         # 5. Return your AI response, plus the thread_id so Postman knows it

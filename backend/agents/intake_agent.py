@@ -1,5 +1,5 @@
+from langchain.chat_models import init_chat_model
 from dotenv import load_dotenv
-import os
 from langchain import messages
 from langchain.chat_models import init_chat_model
 from langchain_openai import ChatOpenAI
@@ -11,117 +11,16 @@ from pydantic import BaseModel, Field
 import requests
 import uuid
 
+load_dotenv()
 from typing import List, Optional, TypedDict
 
 from agents.utils import places_extracter
-
-load_dotenv()
-
-MAPS_KEY=os.getenv("MAPS_API_KEY")
+from agents.state import MapsState, TripStateExtractor
+import os
 
 model = init_chat_model("gpt-4.1-nano")
 
-class Attraction(TypedDict):
-    name: str
-    rating:float
-    reviews:int
-    address:str
-    latitude:float
-    longitude:float
-
-class MapsState(TypedDict):
-
-    destination: str
-    attractions:List[Attraction]
-
-    trip_days: int | None
-    budget: int | None
-    transportation: str | None
-    hotel_type: str | None
-
-    messages: list
-
-
-class TripStateExtractor(BaseModel):
-    """Extracts trip details from the user's conversation."""
-    destination: Optional[str] = Field(default=None, description="The city or country the user wants to visit")
-    trip_days: Optional[int] = Field(default=None, description="The total number of days for the trip")
-    budget: Optional[int] = Field(default=None, description="The total budget in numbers")
-    transportation: Optional[str] = Field(default=None, description="Mode of transport (e.g., flight, car, train)")
-    hotel_type: Optional[str] = Field(default=None, description="Type of hotel (e.g., luxury, budget, hostel)")
-class MapsAgent:
-
-    def call_maps(state):
-
-        url = "https://places.googleapis.com/v1/places:searchText"
-
-        headers = {
-            "Content-Type": "application/json",
-            "X-Goog-Api-Key": MAPS_KEY,
-            "X-Goog-FieldMask": (
-                "places.displayName,"
-                "places.rating,"
-                "places.userRatingCount,"
-                "places.formattedAddress,"
-                "places.location"
-            )
-        }
-
-        data = {
-            "textQuery": f"top attractions in {state.get("destination")}"
-        }
-
-        response = requests.post(
-            url,
-            headers=headers,
-            json=data
-        )
-        
-        attractions= places_extracter.extract_places(response)
-        
-
-        return {
-        "attractions": attractions
-    }
-
-    
-
-    def top_attraction_llm_call(state: MapsState):
-
-        attractions = state.get("attractions", [])
-
-        # 2. Handle the case where no attractions were found
-        if not attractions:
-            error_response = (
-                f"I couldn't find any specific attractions for {state.get('destination', 'that location')}. "
-                "Could you try spelling it differently, or pick another destination?"
-            )
-            return {
-                **state,
-                "messages": state.get("messages", []) + [error_response]
-            }
-
-        response = (
-            f"Some popular attractions in "
-            f"{state.get("destination"):}\n\n"
-        )
-
-        for i, place in enumerate(attractions, start=1):
-            response += (
-                f"{i}. {place['name']}\n"
-                f"⭐ Rating: {place['rating']} "
-                f"({place['reviews']} reviews)\n\n"
-            )
-
-        response += "Let's Curate according to your preferences. How many days you are planning?"
-
-        return {
-            **state,
-            "messages": state.get("messages", []) + [response]
-        }    
-    
-    
-    
+class IntakeAgent:
     def extract_user_info(state: MapsState):
         messages = state.get("messages", [])
         if not messages:
@@ -129,8 +28,7 @@ class MapsAgent:
             
         recent_message = messages[-1]
         
-        # 1. BULLETPROOF TEXT EXTRACTION
-        # Handles LangChain message objects, tuples, or raw strings
+        
         if hasattr(recent_message, 'content'):
             text_to_analyze = recent_message.content
         elif isinstance(recent_message, tuple):
@@ -176,11 +74,11 @@ class MapsAgent:
         if not state.get("transportation"):
             return "ask_transport"
 
-        if not state.get("hotels"):
+        if not state.get("hotel_type"):
             return "ask_hotel"
         
 
-        return END
+        return "last_message"
     
     def ask_destination(state: MapsState):
 
@@ -215,6 +113,8 @@ class MapsAgent:
             ["What type of hotel do you prefer? (e.g., dormitory, budget, luxury, boutique)"]
         }
     
+    def last_message(state:MapsState):
+        return {"messages": state.get("messages", []) + ["Thank you for providing the details. We will now proceed to plan your trip!"]}
     agent=StateGraph(MapsState)
 
     agent.add_node("extractor", extract_user_info)
@@ -223,8 +123,7 @@ class MapsAgent:
     agent.add_node("ask_budget", ask_budget)
     agent.add_node("ask_transport", ask_transport)
     agent.add_node("ask_hotel", ask_hotel)
-    agent.add_node("attraction_agent", call_maps)
-    agent.add_node("top_attraction_llm",top_attraction_llm_call)
+    agent.add_node("last_message", last_message)
 
     agent.add_edge(START, "extractor")
     agent.add_conditional_edges(
@@ -236,20 +135,13 @@ class MapsAgent:
             "ask_budget": "ask_budget",
             "ask_transport": "ask_transport",
             "ask_hotel": "ask_hotel",
-            END: END
+            "last_message": "last_message"
         }
         )
-
     agent.add_edge(
         "ask_destination",
        END
     )
-    # agent.add_edge(
-    #     "attraction_agent",
-    #    "top_attraction_llm"
-    # )
-
-    agent.add_edge("top_attraction_llm",END)
 
     agent.add_edge(
         "ask_trip_days",
@@ -270,10 +162,11 @@ class MapsAgent:
         "ask_hotel",
         END
     )
-    # agent.add_edge("attraction_agent", "top_attraction_llm")
-    agent.add_edge("top_attraction_llm", END)
 
-
+    agent.add_edge(
+        "last_message",
+        END
+    )
 
     memory = MemorySaver() 
     app = agent.compile(checkpointer=memory)
