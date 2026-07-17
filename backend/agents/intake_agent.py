@@ -115,6 +115,7 @@ class IntakeAgent:
     
     def last_message(state:MapsState):
         return {"messages": state.get("messages", []) + ["Thank you for providing the details. We will now proceed to plan your trip!"]}
+    
     agent=StateGraph(MapsState)
 
     agent.add_node("extractor", extract_user_info)

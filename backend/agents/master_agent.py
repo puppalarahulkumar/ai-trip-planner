@@ -7,6 +7,7 @@ from langgraph import graph
 from langgraph.checkpoint import memory
 from langgraph.graph import END, START, StateGraph
 from langgraph.checkpoint.memory import MemorySaver
+from langchain_core.prompts import ChatPromptTemplate
 from pydantic import BaseModel, Field
 import requests
 import uuid
@@ -17,6 +18,8 @@ from typing import List, Optional, TypedDict
 from agents.utils import places_extracter
 from agents.intake_agent import IntakeAgent
 from agents.state import MapsState
+from agents.attractionAgent import AttractionAgent
+from agents.hotel_agent import HotelAgent
 
 load_dotenv()
 
@@ -27,53 +30,79 @@ model = init_chat_model("gpt-4.1-nano",api_key=OPENAI_API_KEY)
 
 class MapsAgent:
 
-    def top_attraction_llm_call(state: MapsState):
-
-        attractions = state.get("attractions", [])
-
-        # 2. Handle the case where no attractions were found
-        if not attractions:
-            error_response = (
-                f"I couldn't find any specific attractions for {state.get('destination', 'that location')}. "
-                "Could you try spelling it differently, or pick another destination?"
-            )
-            return {
-                **state,
-                "messages": state.get("messages", []) + [error_response]
-            }
-
-        response = (
-            f"Some popular attractions in "
-            f"{state.get("destination"):}\n\n"
-        )
-
-        for i, place in enumerate(attractions, start=1):
-            response += (
-                f"{i}. {place['name']}\n"
-                f"⭐ Rating: {place['rating']} "
-                f"({place['reviews']} reviews)\n\n"
-            )
-
-        response += "Let's Curate according to your preferences. How many days you are planning?"
-
-        return {
-            **state,
-            "messages": state.get("messages", []) + [response]
-        }    
-
     def intake_agent(state:MapsState):
         intakeAgent=IntakeAgent()
         intake_agent=intakeAgent.app.invoke(state)
         return intake_agent
     
     def attraction_agent(state:MapsState):
-        pass
+        attractionAgent=AttractionAgent()
+
+        return attractionAgent.call_maps(state)
 
     def hotels_agent(state:MapsState):
-        pass
+        hotelAgent=HotelAgent()
+        return hotelAgent.hotels_agent(state)
 
     def planning_agent(state:MapsState):
-        pass
+        print(f"--- 📝 Generating Final Itinerary for {state.get('destination')} ---")
+        
+        # 1. Extract everything from the state
+        destination = state.get("destination", "Unknown Destination")
+        trip_days = state.get("trip_days", 3)
+        budget = state.get("budget", 0)
+        attractions = state.get("attractions", [])
+        hotels = state.get("hotels", [])
+
+        # 2. Format the data so the LLM can read it easily
+        # We just extract the names to save tokens and keep the LLM focused
+        attraction_names = [place['name'] for place in attractions]
+        hotel_names = [hotel['name'] for hotel in hotels]
+
+        # 3. Create the Prompt Template
+        system_prompt = """You are an expert, highly organized AI travel planner. 
+        Your job is to create a realistic, well-paced day-by-day itinerary for the user.
+        
+        Trip Details:
+        - Destination: {destination}
+        - Duration: {trip_days} days
+        - Total Budget: ₹{budget}
+        
+        Available Attractions to include:
+        {attractions}
+        
+        Recommended Hotels to mention:
+        {hotels}
+        
+        Instructions:
+        1. Start with a warm, exciting welcome message.
+        2. Recommend ONE of the provided hotels as the best base camp.
+        3. Create a day-by-day schedule (e.g., Day 1, Day 2). Distribute the provided attractions logically so the user isn't rushed.
+        4. Format the output using clear Markdown headings and bullet points.
+        5. End with a friendly sign-off wishing them a great trip.
+        """
+
+        prompt = ChatPromptTemplate.from_messages([
+            ("system", system_prompt),
+            ("human", "Please generate my final itinerary!")
+        ])
+
+        # 4. Create the chain and invoke the LLM
+        chain = prompt | model # Replace 'llm' with whatever your OpenAI/Chat model variable is named
+        
+        response = chain.invoke({
+            "destination": destination,
+            "trip_days": trip_days,
+            "budget": budget,
+            "attractions": ", ".join(attraction_names),
+            "hotels": ", ".join(hotel_names)
+        })
+
+        # 5. Update the state to mark planning as complete
+        return {
+            "finalPlanning": response.content,
+            "messages": [("assistant", response.content)]
+        }
 
     def supervisor(state: MapsState):
 
@@ -84,6 +113,7 @@ class MapsAgent:
             return "attraction_agent"
 
         if not state.get("hotels"):
+            
             return "hotels_agent"
 
         if not state.get("finalPlanning"):
@@ -97,7 +127,7 @@ class MapsAgent:
     agent.add_node("attraction_agent",attraction_agent)
     agent.add_node("hotels_agent",hotels_agent)
     agent.add_node("planning_agent",planning_agent)
-
+    
     agent.add_edge(START, "intake_agent")
     agent.add_conditional_edges(
         "intake_agent",

@@ -1,5 +1,5 @@
 import requests
-import places_extracter
+from agents.utils.places_extracter import extract_places
 
 from dotenv import load_dotenv
 import os
@@ -33,9 +33,9 @@ def call_maps(state):
             json=data
         )
         
-        attractions= places_extracter.extract_places(response)
-        
+        attractions= extract_places(response)
+
 
         return {
         "attractions": attractions
-    }
+    }        

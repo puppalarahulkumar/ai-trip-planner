@@ -1,0 +1,3142 @@
+{
+    "search_metadata": {
+        "id": "6a5a1c362b15b9814278a730",
+        "status": "Success",
+        "json_endpoint": "https://serpapi.com/searches/JJJWqX5Vz0vHMlG8QZqJ7w/6a5a1c362b15b9814278a730.json",
+        "created_at": "2026-07-17T12:12:38.116Z",
+        "processed_at": "2026-07-17T12:12:38.124Z",
+        "google_hotels_url": "https://www.google.com/travel/search?q=puri&hl=en&gl=in",
+        "raw_html_file": "https://serpapi.com/searches/JJJWqX5Vz0vHMlG8QZqJ7w/6a5a1c362b15b9814278a730.html",
+        "prettify_html_file": "https://serpapi.com/searches/JJJWqX5Vz0vHMlG8QZqJ7w/6a5a1c362b15b9814278a730.prettify",
+        "total_time_taken": {
+            "float": 1.1343543529510498
+        }
+    },
+    "search_parameters": {
+        "engine": "google_hotels",
+        "q": "puri",
+        "gl": "in",
+        "hl": "en",
+        "currency": "INR",
+        "check_in_date": "2026-07-18",
+        "check_out_date": "2026-07-19",
+        "adults": 2,
+        "children": 0,
+        "sort_by": "3"
+    },
+    "search_information": {
+        "total_results": 1347
+    },
+    "brands": [
+        {
+            "id": 465,
+            "name": "FabHotels"
+        },
+        {
+            "id": 202,
+            "name": "IHCL",
+            "children": [
+                {
+                    "id": 203,
+                    "name": "Taj Hotels"
+                }
+            ]
+        },
+        {
+            "id": 474,
+            "name": "ITC Hotels Limited",
+            "children": [
+                {
+                    "id": 477,
+                    "name": "Fortune Hotels"
+                }
+            ]
+        },
+        {
+            "id": 353,
+            "name": "OYO",
+            "children": [
+                {
+                    "id": 401,
+                    "name": "Collection O"
+                },
+                {
+                    "id": 404,
+                    "name": "Flagship"
+                },
+                {
+                    "id": 400,
+                    "name": "Hotel O"
+                },
+                {
+                    "id": 99,
+                    "name": "OYO Rooms"
+                },
+                {
+                    "id": 350,
+                    "name": "OYO Townhouse"
+                },
+                {
+                    "id": 402,
+                    "name": "Spot On"
+                }
+            ]
+        },
+        {
+            "id": 80,
+            "name": "Radisson Hotel Group",
+            "children": [
+                {
+                    "id": 132,
+                    "name": "Park Inn by Radisson"
+                }
+            ]
+        },
+        {
+            "id": 485,
+            "name": "Treebo Club",
+            "children": [
+                {
+                    "id": 488,
+                    "name": "Treebo Hotels"
+                }
+            ]
+        }
+    ],
+    "properties": [
+        {
+            "type": "hotel",
+            "name": "Mor Service J k Inn",
+            "property_token": "ChoIpIDVnsnFrqraARoNL2cvMTF4MnF3cncxMRAB",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChoIpIDVnsnFrqraARoNL2cvMTF4MnF3cncxMRAB&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.7890932,
+                "longitude": 85.8018507
+            },
+            "rate_per_night": {
+                "lowest": "₹932",
+                "extracted_lowest": 932,
+                "before_taxes_fees": "₹885",
+                "extracted_before_taxes_fees": 885
+            },
+            "total_rate": {
+                "lowest": "₹932",
+                "extracted_lowest": 932,
+                "before_taxes_fees": "₹885",
+                "extracted_before_taxes_fees": 885
+            },
+            "nearby_places": [
+                {
+                    "name": "Puri Light House",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "7 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 26 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "The Lotus Hotel",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "6 min"
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XBLpZoHgLRvk0MDiKD7vEQ&cb_client=search.estubs.gps&w=287&h=192&yaw=346.39215&pitch=0&thumbfov=100&scale=2",
+                    "original_image": "https://lh5.googleusercontent.com/p/XBLpZoHgLRvk0MDiKD7vEQ=s10000"
+                }
+            ],
+            "overall_rating": 2.3,
+            "reviews": 10,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 3
+                },
+                {
+                    "stars": 4,
+                    "count": 0
+                },
+                {
+                    "stars": 3,
+                    "count": 0
+                },
+                {
+                    "stars": 2,
+                    "count": 1
+                },
+                {
+                    "stars": 1,
+                    "count": 6
+                }
+            ],
+            "location_rating": 2.7,
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIpIDVnsnFrqraARoNL2cvMTF4MnF3cncxMRAB",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIpIDVnsnFrqraARoNL2cvMTF4MnF3cncxMRAB"
+        },
+        {
+            "type": "hotel",
+            "name": "Chanduka Palace (300 mtr from Jagannath temple)",
+            "description": "Straightforward rooms with Wi-Fi & air conditioning in an unassuming hotel offering parking.",
+            "link": "https://chandukapalace.com/",
+            "property_token": "ChkI0-bMtfv56Ph2Gg0vZy8xMXYwZ2xidDdfEAE",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChkI0-bMtfv56Ph2Gg0vZy8xMXYwZ2xidDdfEAE&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.806069,
+                "longitude": 85.82388639999999
+            },
+            "check_in_time": "9:00 AM",
+            "check_out_time": "7:00 AM",
+            "rate_per_night": {
+                "lowest": "₹1,288",
+                "extracted_lowest": 1288,
+                "before_taxes_fees": "₹1,288",
+                "extracted_before_taxes_fees": 1288
+            },
+            "total_rate": {
+                "lowest": "₹1,288",
+                "extracted_lowest": 1288,
+                "before_taxes_fees": "₹1,288",
+                "extracted_before_taxes_fees": 1288
+            },
+            "nearby_places": [
+                {
+                    "name": "Shree Jagannatha Temple Puri",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "8 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 28 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Flavour’s Fusion Restaurant",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "9 min"
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTFvV32JxBOUb0JLDWjaMAMuSkSmy3uocrraq3RzopJyFAz6fzdK2ohSvAI5ngbSLZ-Z2Uynhws_2ptDiHQXLzD40UhiX1o8ka1A7woSfQ8N-i56p2_Ond4A3BixIFuvVQHKaP=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTFvV32JxBOUb0JLDWjaMAMuSkSmy3uocrraq3RzopJyFAz6fzdK2ohSvAI5ngbSLZ-Z2Uynhws_2ptDiHQXLzD40UhiX1o8ka1A7woSfQ8N-i56p2_Ond4A3BixIFuvVQHKaP=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_S98YgG50Isxiol--CEvvf1OT4tFCWB0E9YK2O4vk0aZSFH4Q0SLQ8HrJEj2XWRGcWXyZeNhE8EPBVYExn3LTccdul607kIgVVM5TNnktCws9qC5xM-ISsIoiqJOxJvwMN576JfuEVSY8=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_S98YgG50Isxiol--CEvvf1OT4tFCWB0E9YK2O4vk0aZSFH4Q0SLQ8HrJEj2XWRGcWXyZeNhE8EPBVYExn3LTccdul607kIgVVM5TNnktCws9qC5xM-ISsIoiqJOxJvwMN576JfuEVSY8=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWklrJdq8U1oLRqdEwbFF7rgn-aj01E7Z3H5TrvVNOukp4118NG-gQC7mGMzxw2d9oYfdi_gmGTOZGDnh_ajfWeXTB9eFS46Y-RwP7ELq-QkgjMI-EtMjJNZfGcBUBpkXgCk6EyH=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWklrJdq8U1oLRqdEwbFF7rgn-aj01E7Z3H5TrvVNOukp4118NG-gQC7mGMzxw2d9oYfdi_gmGTOZGDnh_ajfWeXTB9eFS46Y-RwP7ELq-QkgjMI-EtMjJNZfGcBUBpkXgCk6EyH=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnoz1KXLULXRmL1U_ZeUy1ga0tnww_DF4i3s6qZJU7rVH03AW7l1Zk5KQh_Tgq8yrk5qRNWquzJ0rU2TfEzNrlSoY-bGRrsSncpY1JfRWqELpOcIVYDUVtJAi4GbWCHiKg-CtJH3dGr1O4=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnoz1KXLULXRmL1U_ZeUy1ga0tnww_DF4i3s6qZJU7rVH03AW7l1Zk5KQh_Tgq8yrk5qRNWquzJ0rU2TfEzNrlSoY-bGRrsSncpY1JfRWqELpOcIVYDUVtJAi4GbWCHiKg-CtJH3dGr1O4=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0XyO7u0Xfma1oKZqpc6vejLZ0E6ZJ6jOoa2mDmYjK393BKYAixHu11wFsoeI0fdb5K4S9ZvBQqhvJVYEorpSPP31hIlVFUiIL-Aij0Fke50r1yxdwB8bkcHL2BQjZIyIQPssRWQ=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0XyO7u0Xfma1oKZqpc6vejLZ0E6ZJ6jOoa2mDmYjK393BKYAixHu11wFsoeI0fdb5K4S9ZvBQqhvJVYEorpSPP31hIlVFUiIL-Aij0Fke50r1yxdwB8bkcHL2BQjZIyIQPssRWQ=s10000"
+                },
+                {
+                    "thumbnail": "https://lh4.googleusercontent.com/proxy/eXExmckJb79NZlmeudNM8mmofwYF63LiQ0s1Es6_M14Ycx52q-r9P4thvQPids6ZCQQ2ygSW6anjIAWt-QHxZnMzz-eWXI5SCm4-hrGRweDnrhXd_YsmCFM2Hpd6WsL-_FCDI86cWNKKT6iM8AN2Q_iU8jsRig=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/fc/ab/d3/reception.jpg?w=2100&h=1400&s=1"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnEh0Q3Y0-gxcovN_KF0Ywi2H3EhByCdnlyYoLIdM7rpH-r98ci2-a749K3vKTqm4W7gyu14kY9JRQ1erJpFdoUIgv14k8-Edmv7TcuUVmDIiA02osWCBstLpRN1Tz3oBSV1Pk8tfeQ1lLd=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnEh0Q3Y0-gxcovN_KF0Ywi2H3EhByCdnlyYoLIdM7rpH-r98ci2-a749K3vKTqm4W7gyu14kY9JRQ1erJpFdoUIgv14k8-Edmv7TcuUVmDIiA02osWCBstLpRN1Tz3oBSV1Pk8tfeQ1lLd=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlbYXr4U4BxorITNnZTNFKFNWv1G6-veBRT5qcgZFa_TQsfsGMskI324zp9vxghD3yfX2KdbZoqx7gGCr9UeKg7O683XD_c2ZUV4TC8fXhah-SmRbR6am287n4XgDTuf1yF8dQE=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlbYXr4U4BxorITNnZTNFKFNWv1G6-veBRT5qcgZFa_TQsfsGMskI324zp9vxghD3yfX2KdbZoqx7gGCr9UeKg7O683XD_c2ZUV4TC8fXhah-SmRbR6am287n4XgDTuf1yF8dQE=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnkwyKTkBtR0AFITqalSyug62y9DMlQtWPIIeTFtjLwUyhO18DKKTfXjZ0FslzdN8eTdkOwdHIHJREwdLDM7arRlj6HzHYevAW9aDNLo_nPiw5yRnHeaYBBer-hVDrT-3IowgJEhbhE4Iuk=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnkwyKTkBtR0AFITqalSyug62y9DMlQtWPIIeTFtjLwUyhO18DKKTfXjZ0FslzdN8eTdkOwdHIHJREwdLDM7arRlj6HzHYevAW9aDNLo_nPiw5yRnHeaYBBer-hVDrT-3IowgJEhbhE4Iuk=s10000"
+                }
+            ],
+            "overall_rating": 4.4,
+            "reviews": 852,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 638
+                },
+                {
+                    "stars": 4,
+                    "count": 89
+                },
+                {
+                    "stars": 3,
+                    "count": 32
+                },
+                {
+                    "stars": 2,
+                    "count": 12
+                },
+                {
+                    "stars": 1,
+                    "count": 81
+                }
+            ],
+            "location_rating": 4.5,
+            "reviews_breakdown": [
+                {
+                    "name": "Service",
+                    "description": "Service",
+                    "total_mentioned": 293,
+                    "positive": 269,
+                    "negative": 22,
+                    "neutral": 2,
+                    "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChkI0-bMtfv56Ph2Gg0vZy8xMXYwZ2xidDdfEAE"
+                },
+                {
+                    "name": "Location",
+                    "description": "Location",
+                    "total_mentioned": 141,
+                    "positive": 111,
+                    "negative": 5,
+                    "neutral": 25,
+                    "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChkI0-bMtfv56Ph2Gg0vZy8xMXYwZ2xidDdfEAE"
+                },
+                {
+                    "name": "Property",
+                    "description": "Property",
+                    "total_mentioned": 235,
+                    "positive": 216,
+                    "negative": 16,
+                    "neutral": 3,
+                    "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChkI0-bMtfv56Ph2Gg0vZy8xMXYwZ2xidDdfEAE"
+                },
+                {
+                    "name": "Cleanliness",
+                    "description": "Cleanliness",
+                    "total_mentioned": 96,
+                    "positive": 86,
+                    "negative": 7,
+                    "neutral": 3,
+                    "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChkI0-bMtfv56Ph2Gg0vZy8xMXYwZ2xidDdfEAE"
+                },
+                {
+                    "name": "Bathroom",
+                    "description": "Bathroom and toiletries",
+                    "total_mentioned": 33,
+                    "positive": 18,
+                    "negative": 11,
+                    "neutral": 4,
+                    "category_token": "CStECHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxwwqYBAC6uRKp",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=CStECHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxwwqYBAC6uRKp&engine=google_hotels_reviews&hl=en&property_token=ChkI0-bMtfv56Ph2Gg0vZy8xMXYwZ2xidDdfEAE"
+                },
+                {
+                    "name": "Atmosphere",
+                    "description": "Atmosphere",
+                    "total_mentioned": 42,
+                    "positive": 42,
+                    "negative": 0,
+                    "neutral": 0,
+                    "category_token": "1EvKb3ica1yRnFiSmp5fVDl5lWNJbn5xQUZqUSojEhsACBsOoA",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=1EvKb3ica1yRnFiSmp5fVDl5lWNJbn5xQUZqUSojEhsACBsOoA&engine=google_hotels_reviews&hl=en&property_token=ChkI0-bMtfv56Ph2Gg0vZy8xMXYwZ2xidDdfEAE"
+                }
+            ],
+            "amenities": [
+                "Free Wi-Fi",
+                "Air conditioning",
+                "Restaurant",
+                "Room service",
+                "Airport shuttle",
+                "Full-service laundry",
+                "Accessible",
+                "Smoke-free property"
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI0-bMtfv56Ph2Gg0vZy8xMXYwZ2xidDdfEAE",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI0-bMtfv56Ph2Gg0vZy8xMXYwZ2xidDdfEAE"
+        },
+        {
+            "type": "hotel",
+            "name": "HOTEL TITILI PLAZA",
+            "link": "https://www.hoteltitiliplaza.com/",
+            "property_token": "ChkI_IHjo6DS6qgVGg0vZy8xMXYzdHc2NXJmEAE",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChkI_IHjo6DS6qgVGg0vZy8xMXYzdHc2NXJmEAE&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.797406799999997,
+                "longitude": 85.80096499999999
+            },
+            "check_in_time": "9:00 AM",
+            "check_out_time": "8:00 AM",
+            "rate_per_night": {
+                "lowest": "₹1,609",
+                "extracted_lowest": 1609,
+                "before_taxes_fees": "₹1,510",
+                "extracted_before_taxes_fees": 1510
+            },
+            "total_rate": {
+                "lowest": "₹1,609",
+                "extracted_lowest": 1609,
+                "before_taxes_fees": "₹1,510",
+                "extracted_before_taxes_fees": 1510
+            },
+            "nearby_places": [
+                {
+                    "name": "Swargadwar Sea Beach",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "10 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 30 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Namaste Bharat A Multi-Cuisine Restaurant",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "7 min"
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJCfkQ5fKEujBHYJFCiQjULiK3Z84mEt1UzDSOlcFUM02PzTWyLjGNx9pQMtccREDjowJxzmBrfrN4pauJZbhpfcAVvn-I--M3bpAKHOIFSpnfkm3_jpJ0j0agTyQyv6jLKO0W=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJCfkQ5fKEujBHYJFCiQjULiK3Z84mEt1UzDSOlcFUM02PzTWyLjGNx9pQMtccREDjowJxzmBrfrN4pauJZbhpfcAVvn-I--M3bpAKHOIFSpnfkm3_jpJ0j0agTyQyv6jLKO0W=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3-NYahhqWrqby2LeahNdSDkmZFCJcPKWPZwJS4RTdNCkRX_rOXmCSE38T54FQZv2GeDV0pytnqaoj5RLRdIull6kEXXoCBQ9ePEtk7K3NkuQqZDm9nAzi7aly4ZEpfL0SXVDA=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3-NYahhqWrqby2LeahNdSDkmZFCJcPKWPZwJS4RTdNCkRX_rOXmCSE38T54FQZv2GeDV0pytnqaoj5RLRdIull6kEXXoCBQ9ePEtk7K3NkuQqZDm9nAzi7aly4ZEpfL0SXVDA=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlikc9BivLss_1sXrluXOeKffZ6kGZVt06ioy_VSf1dCl-6rcLBAfJc4JmJVGRQmZxeFX4yxaCh92_yHQbuqaCqISlami2M3vToC2vJCj9kaSAikVtW582jCZ6taoc5H8nil6TGvZ1m72wO=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlikc9BivLss_1sXrluXOeKffZ6kGZVt06ioy_VSf1dCl-6rcLBAfJc4JmJVGRQmZxeFX4yxaCh92_yHQbuqaCqISlami2M3vToC2vJCj9kaSAikVtW582jCZ6taoc5H8nil6TGvZ1m72wO=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLDIvR6bawPQukq0Ovhpw8-EHYE8TTI83iQwofBCK6hjPuznN1EmU55FwcdE90K1KLeh_FrLfDezs6vpSZjPdh8K0p2XNhoHgTzJeiIdsn48pYbPmShXeS4YEfGzMTytXYyyd7=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLDIvR6bawPQukq0Ovhpw8-EHYE8TTI83iQwofBCK6hjPuznN1EmU55FwcdE90K1KLeh_FrLfDezs6vpSZjPdh8K0p2XNhoHgTzJeiIdsn48pYbPmShXeS4YEfGzMTytXYyyd7=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl65Qy55HSwwtAjtY1yNTnGfZzgsHoY6kJnVfOrBzwcKA4Qu0u8d1pU2bnfs3vp23JSyA04xbox64CtYPGyRsFu7jqtFQkfRd8eYgA5vmrhNv5FUjNPS3241hD_zLChpLJpPUVCyiQeQVc=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl65Qy55HSwwtAjtY1yNTnGfZzgsHoY6kJnVfOrBzwcKA4Qu0u8d1pU2bnfs3vp23JSyA04xbox64CtYPGyRsFu7jqtFQkfRd8eYgA5vmrhNv5FUjNPS3241hD_zLChpLJpPUVCyiQeQVc=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7RfI_2NOHDyaMZkNpQhqET6A1hskNdvwqG1B6rz7ZynEKmVxHIeeyf9Bdhc8nXM7Mqt61mBwscIQI9Hh7wz32AQg3JlbCsReXoGMUc9jXgPO4N7ElTGSrY64LEI_RddI9e48=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7RfI_2NOHDyaMZkNpQhqET6A1hskNdvwqG1B6rz7ZynEKmVxHIeeyf9Bdhc8nXM7Mqt61mBwscIQI9Hh7wz32AQg3JlbCsReXoGMUc9jXgPO4N7ElTGSrY64LEI_RddI9e48=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-BtIrEAMpO_0ZKzBqC8Avh-HGIAd0X83rPtzwg3cv1X8lTgUEAH02NJhJW-eehN5yb5CopW8wmM_52XiWEsjRP7xeXk-JvPPCfYbzGekFtUOurDRGplpNEKOkpnQCFl9YEFjWAg=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-BtIrEAMpO_0ZKzBqC8Avh-HGIAd0X83rPtzwg3cv1X8lTgUEAH02NJhJW-eehN5yb5CopW8wmM_52XiWEsjRP7xeXk-JvPPCfYbzGekFtUOurDRGplpNEKOkpnQCFl9YEFjWAg=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmwMg6t9doS4ny1yQc5fqjxYKSYae334-e-aU-QCUzy-2vZvVnX5mRdBlX4sa0h84Zh8-9A6blGSUapMjNt54ShLjDSSWnYvLFDjLDdXs9eZbxrFvjUdv1y969ujMjjqzjXbLc=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmwMg6t9doS4ny1yQc5fqjxYKSYae334-e-aU-QCUzy-2vZvVnX5mRdBlX4sa0h84Zh8-9A6blGSUapMjNt54ShLjDSSWnYvLFDjLDdXs9eZbxrFvjUdv1y969ujMjjqzjXbLc=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlSKoHMz-nDqOgQEoSNgk2u1T8geoicXV8Al6E3cTs99Y2uO-5G0ps78u0XJLhkr2G94CFHUqBhYsOITQ97CMbM24CiREb4itBBv1YgyZcj5AJFqNdFREwiE7KvdNSeOLZUvBn4=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlSKoHMz-nDqOgQEoSNgk2u1T8geoicXV8Al6E3cTs99Y2uO-5G0ps78u0XJLhkr2G94CFHUqBhYsOITQ97CMbM24CiREb4itBBv1YgyZcj5AJFqNdFREwiE7KvdNSeOLZUvBn4=s10000"
+                }
+            ],
+            "overall_rating": 4.7,
+            "reviews": 153,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 129
+                },
+                {
+                    "stars": 4,
+                    "count": 10
+                },
+                {
+                    "stars": 3,
+                    "count": 9
+                },
+                {
+                    "stars": 2,
+                    "count": 1
+                },
+                {
+                    "stars": 1,
+                    "count": 4
+                }
+            ],
+            "location_rating": 2.9,
+            "reviews_breakdown": [
+                {
+                    "name": "Service",
+                    "description": "Service",
+                    "total_mentioned": 66,
+                    "positive": 63,
+                    "negative": 2,
+                    "neutral": 1,
+                    "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChkI_IHjo6DS6qgVGg0vZy8xMXYzdHc2NXJmEAE"
+                },
+                {
+                    "name": "Property",
+                    "description": "Property",
+                    "total_mentioned": 58,
+                    "positive": 55,
+                    "negative": 2,
+                    "neutral": 1,
+                    "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChkI_IHjo6DS6qgVGg0vZy8xMXYzdHc2NXJmEAE"
+                },
+                {
+                    "name": "Family",
+                    "description": "Family friendly",
+                    "total_mentioned": 15,
+                    "positive": 13,
+                    "negative": 2,
+                    "neutral": 0,
+                    "category_token": "kuiVx3ica1yRnFiSmp5fVDl5vVtibmZOpUJaUWZqXkpOJeMyiAAAEmwOsg",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=kuiVx3ica1yRnFiSmp5fVDl5vVtibmZOpUJaUWZqXkpOJeMyiAAAEmwOsg&engine=google_hotels_reviews&hl=en&property_token=ChkI_IHjo6DS6qgVGg0vZy8xMXYzdHc2NXJmEAE"
+                },
+                {
+                    "name": "Cleanliness",
+                    "description": "Cleanliness",
+                    "total_mentioned": 25,
+                    "positive": 24,
+                    "negative": 1,
+                    "neutral": 0,
+                    "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChkI_IHjo6DS6qgVGg0vZy8xMXYzdHc2NXJmEAE"
+                },
+                {
+                    "name": "Atmosphere",
+                    "description": "Atmosphere",
+                    "total_mentioned": 18,
+                    "positive": 17,
+                    "negative": 0,
+                    "neutral": 1,
+                    "category_token": "1EvKb3ica1yRnFiSmp5fVDl5lWNJbn5xQUZqUSojEhsACBsOoA",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=1EvKb3ica1yRnFiSmp5fVDl5lWNJbn5xQUZqUSojEhsACBsOoA&engine=google_hotels_reviews&hl=en&property_token=ChkI_IHjo6DS6qgVGg0vZy8xMXYzdHc2NXJmEAE"
+                },
+                {
+                    "name": "Location",
+                    "description": "Location",
+                    "total_mentioned": 19,
+                    "positive": 15,
+                    "negative": 2,
+                    "neutral": 2,
+                    "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChkI_IHjo6DS6qgVGg0vZy8xMXYzdHc2NXJmEAE"
+                }
+            ],
+            "amenities": [
+                "Breakfast ($)",
+                "Free Wi-Fi",
+                "Free parking",
+                "Air conditioning",
+                "Room service",
+                "Kitchen in some rooms",
+                "Full-service laundry",
+                "Smoke-free property"
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI_IHjo6DS6qgVGg0vZy8xMXYzdHc2NXJmEAE",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI_IHjo6DS6qgVGg0vZy8xMXYzdHc2NXJmEAE"
+        },
+        {
+            "type": "hotel",
+            "name": "Hotel Shreyashi",
+            "property_token": "ChoIiaWS_tK_pKqLARoNL2cvMTF4czh5Z2s4dhAB",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChoIiaWS_tK_pKqLARoNL2cvMTF4czh5Z2s4dhAB&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.789321400000002,
+                "longitude": 85.80126159999999
+            },
+            "check_in_time": "2:00 PM",
+            "check_out_time": "12:00 PM",
+            "rate_per_night": {
+                "lowest": "₹1,625",
+                "extracted_lowest": 1625,
+                "before_taxes_fees": "₹1,525",
+                "extracted_before_taxes_fees": 1525
+            },
+            "total_rate": {
+                "lowest": "₹1,625",
+                "extracted_lowest": 1625,
+                "before_taxes_fees": "₹1,525",
+                "extracted_before_taxes_fees": 1525
+            },
+            "deal": "59% less than usual",
+            "deal_description": "Great Deal",
+            "nearby_places": [
+                {
+                    "name": "Puri Light House",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "9 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 26 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "The Lotus Hotel",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "8 min"
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7yacQZ6kGANglG3PwB4B9-bs3_o2mLNtRhovkGu_mwG59u-V4ShcOwIkd3mtAP-_pwdf4iEHgnsxTaDXCB8Sh1FkoZViuZD60SSo2f1m_9pypPEV7X-PTyC3FJE9En3yhlpmedP0xdaBt=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7yacQZ6kGANglG3PwB4B9-bs3_o2mLNtRhovkGu_mwG59u-V4ShcOwIkd3mtAP-_pwdf4iEHgnsxTaDXCB8Sh1FkoZViuZD60SSo2f1m_9pypPEV7X-PTyC3FJE9En3yhlpmedP0xdaBt=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnAuo7yysuXiOg8i8dvCWUNEwswuFvnW9atd4owkv-o7B97-hF-lVKFI2zF_JD8PUoPHzJ8ykRF-UvQZdjB2O7naJmZdTLVlj62kZYEz9YldUCzLT4TaJJwVd8yXhE7WMHgKYJO1spkTsw=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnAuo7yysuXiOg8i8dvCWUNEwswuFvnW9atd4owkv-o7B97-hF-lVKFI2zF_JD8PUoPHzJ8ykRF-UvQZdjB2O7naJmZdTLVlj62kZYEz9YldUCzLT4TaJJwVd8yXhE7WMHgKYJO1spkTsw=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQiygzCKPgp2EcnLETE7Jtegszrc0Qw6VbAhTwdwcR0EtK7zx7fQ9LpF7Zf-jOfqWjafqCfVpUGY09MaFo_fLssrpD-wUSPpcxpVlJv5b1S81lYMsAQiLQGpa-SWrIYLH6vSntAYgc1Q0=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQiygzCKPgp2EcnLETE7Jtegszrc0Qw6VbAhTwdwcR0EtK7zx7fQ9LpF7Zf-jOfqWjafqCfVpUGY09MaFo_fLssrpD-wUSPpcxpVlJv5b1S81lYMsAQiLQGpa-SWrIYLH6vSntAYgc1Q0=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkvJraUB87sKVXQDR_7mFWJULPp1EzB54ysuPFzNetApqXDdFJ8bi1D3gnekm6tMj-kEh-4SlyQILIWYTLRGMuu8seMU8ZoX97C7WrsRYT55hd7NlnlaCm9-FqIGYtd8L3q-6-OfnTeIgi4=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkvJraUB87sKVXQDR_7mFWJULPp1EzB54ysuPFzNetApqXDdFJ8bi1D3gnekm6tMj-kEh-4SlyQILIWYTLRGMuu8seMU8ZoX97C7WrsRYT55hd7NlnlaCm9-FqIGYtd8L3q-6-OfnTeIgi4=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHqvid0F0XPeFgsZ-dUAoPCOw7b-xQT0zIqMwG1iBdWJ2Smbp1MQIpfiA0deZvfmJfZojrqyQUl9PiNYR5MazSv_C-px5TyuYe-abMnUU0imz517e_lpBSTBzN66ojHBMeq5B0UGap6Du_=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHqvid0F0XPeFgsZ-dUAoPCOw7b-xQT0zIqMwG1iBdWJ2Smbp1MQIpfiA0deZvfmJfZojrqyQUl9PiNYR5MazSv_C-px5TyuYe-abMnUU0imz517e_lpBSTBzN66ojHBMeq5B0UGap6Du_=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1kyg12DKYJRcHrRmkoJc-t3uB2d4kvVqCSpRzBxtyOVHOUW4xn8admSmiGT6dLH5mSX6LwWLE-0yOKGkGIwOYPFE_7OeL-XQE9fyOosNEXb_DUmXAejp-VFvPnli-ktL9nQtGCaA7MRUH=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1kyg12DKYJRcHrRmkoJc-t3uB2d4kvVqCSpRzBxtyOVHOUW4xn8admSmiGT6dLH5mSX6LwWLE-0yOKGkGIwOYPFE_7OeL-XQE9fyOosNEXb_DUmXAejp-VFvPnli-ktL9nQtGCaA7MRUH=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5XhkFzWVQ53cgYK5YLLIU6WfG47BTZW8QPgohlG6QLmjFDtRFhUNTPue5eR0ZDWrgnS3mC4coLWBL3lkxSYca7lPqDSLNorsPeY_StLHuO3E23h9PrwzS2bthHW0hXwbSxzUEQVszK9iM=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5XhkFzWVQ53cgYK5YLLIU6WfG47BTZW8QPgohlG6QLmjFDtRFhUNTPue5eR0ZDWrgnS3mC4coLWBL3lkxSYca7lPqDSLNorsPeY_StLHuO3E23h9PrwzS2bthHW0hXwbSxzUEQVszK9iM=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbyhzPRq2csPfxv82vLoPxbRGMykjRQNGHmvgZeO5qa_Tj2M7Q--qcPmAKx4AMOStdegGe4D_PEfxj8PTnNj8n1kuYeQVSlGS_v0OcAhzgHaJTNMryWJs24zzzcJfv8XWFr7PDRdfcXbvf=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbyhzPRq2csPfxv82vLoPxbRGMykjRQNGHmvgZeO5qa_Tj2M7Q--qcPmAKx4AMOStdegGe4D_PEfxj8PTnNj8n1kuYeQVSlGS_v0OcAhzgHaJTNMryWJs24zzzcJfv8XWFr7PDRdfcXbvf=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRZplPBLW7agF-RFIMt9EJeptFQbLIc476U69NZ8NGpJ7x_rBh4g2H3f8QFQoCju0Jkk1Yy17ueyLEnya2SOAxGRSmHiqN7Hds7P-sVxiF4wqAUdCHg0UhyiTFdMP311y-PAYBfpFapzas=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRZplPBLW7agF-RFIMt9EJeptFQbLIc476U69NZ8NGpJ7x_rBh4g2H3f8QFQoCju0Jkk1Yy17ueyLEnya2SOAxGRSmHiqN7Hds7P-sVxiF4wqAUdCHg0UhyiTFdMP311y-PAYBfpFapzas=s10000"
+                }
+            ],
+            "overall_rating": 4.7,
+            "reviews": 174,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 142
+                },
+                {
+                    "stars": 4,
+                    "count": 24
+                },
+                {
+                    "stars": 3,
+                    "count": 3
+                },
+                {
+                    "stars": 2,
+                    "count": 1
+                },
+                {
+                    "stars": 1,
+                    "count": 4
+                }
+            ],
+            "location_rating": 2.7,
+            "reviews_breakdown": [
+                {
+                    "name": "Service",
+                    "description": "Service",
+                    "total_mentioned": 21,
+                    "positive": 21,
+                    "negative": 0,
+                    "neutral": 0,
+                    "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChoIiaWS_tK_pKqLARoNL2cvMTF4czh5Z2s4dhAB"
+                },
+                {
+                    "name": "Nature",
+                    "description": "Nature and outdoor activities",
+                    "total_mentioned": 7,
+                    "positive": 7,
+                    "negative": 0,
+                    "neutral": 0,
+                    "category_token": "3xjAEHica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmoxwzKINAAIXRQw",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=3xjAEHica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmoxwzKINAAIXRQw&engine=google_hotels_reviews&hl=en&property_token=ChoIiaWS_tK_pKqLARoNL2cvMTF4czh5Z2s4dhAB"
+                },
+                {
+                    "name": "Location",
+                    "description": "Location",
+                    "total_mentioned": 8,
+                    "positive": 8,
+                    "negative": 0,
+                    "neutral": 0,
+                    "category_token": "xyUYpHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cAZwEAzlYM3Q",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=xyUYpHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cAZwEAzlYM3Q&engine=google_hotels_reviews&hl=en&property_token=ChoIiaWS_tK_pKqLARoNL2cvMTF4czh5Z2s4dhAB"
+                },
+                {
+                    "name": "Property",
+                    "description": "Property",
+                    "total_mentioned": 13,
+                    "positive": 13,
+                    "negative": 0,
+                    "neutral": 0,
+                    "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChoIiaWS_tK_pKqLARoNL2cvMTF4czh5Z2s4dhAB"
+                },
+                {
+                    "name": "Room",
+                    "description": "Room amenities",
+                    "total_mentioned": 5,
+                    "positive": 4,
+                    "negative": 0,
+                    "neutral": 1,
+                    "category_token": "JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G&engine=google_hotels_reviews&hl=en&property_token=ChoIiaWS_tK_pKqLARoNL2cvMTF4czh5Z2s4dhAB"
+                },
+                {
+                    "name": "Atmosphere",
+                    "description": "Atmosphere",
+                    "total_mentioned": 5,
+                    "positive": 5,
+                    "negative": 0,
+                    "neutral": 0,
+                    "category_token": "i_dZKHica1yRnFiSmp5fVDl5lWNJbn5xQUZqUSoDEhsACA8Onw",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=i_dZKHica1yRnFiSmp5fVDl5lWNJbn5xQUZqUSoDEhsACA8Onw&engine=google_hotels_reviews&hl=en&property_token=ChoIiaWS_tK_pKqLARoNL2cvMTF4czh5Z2s4dhAB"
+                }
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIiaWS_tK_pKqLARoNL2cvMTF4czh5Z2s4dhAB",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIiaWS_tK_pKqLARoNL2cvMTF4czh5Z2s4dhAB"
+        },
+        {
+            "type": "hotel",
+            "name": "New Ashok Royal",
+            "link": "http://srtourandtravels.in/",
+            "property_token": "ChoI5Ybol8v5o_vPARoNL2cvMTF2NXd2dG1xdhAB",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChoI5Ybol8v5o_vPARoNL2cvMTF2NXd2dG1xdhAB&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.790780299999998,
+                "longitude": 85.8051258
+            },
+            "check_in_time": "2:00 PM",
+            "rate_per_night": {
+                "lowest": "₹1,854",
+                "extracted_lowest": 1854,
+                "before_taxes_fees": "₹1,766",
+                "extracted_before_taxes_fees": 1766
+            },
+            "total_rate": {
+                "lowest": "₹1,854",
+                "extracted_lowest": 1854,
+                "before_taxes_fees": "₹1,766",
+                "extracted_before_taxes_fees": 1766
+            },
+            "nearby_places": [
+                {
+                    "name": "Puri Light House",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "3 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 27 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "The Lotus Hotel",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "1 min"
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "thumbnail": "https://lh6.googleusercontent.com/proxy/95Rmd9HmW7LlCk-u86y08lxRQT9qIh-yz2O9H0atgo4FZ0UxbJEjH4Gv8dWAW2g0Pjh4BuwBpdPSX_MI3pNXbQzX_KtXX265_sAa_kBXmXmTm9EUO0jDOcPesc4URATS9CUo5o__WO_yAvW0z6nXTuKuAJ-SdS4=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://images.trvl-media.com/lodging/118000000/117020000/117014600/117014515/acc5c18a_z.jpg"
+                },
+                {
+                    "thumbnail": "https://lh6.googleusercontent.com/proxy/WpM-oAA5ty8_P8dX5dE5BoB5f0TizoyYzDE0T4kspOyRExDihfv2l5AaYv7P1L4WNv3suHk1MCLo-jcWWj5GCNJL7Ao97f3Ovece_9-w8at_8-pJPOJdeYspVozpYZtDlLChCbgzL6ZmwysbVgnUygHF0ERDww=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://images.trvl-media.com/lodging/118000000/117020000/117014600/117014515/4fe01021_z.jpg"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkcNG0Li-UUj38QS7cMQYGQJTKm-2qkFfxN1mZcrNifPo2mLJVTynbijmscl2JUV_jATESYP4bDS2hX_6wlyq5-CtcDrAnawzsaQct6BxbJxN_an32kpYKQkaLgPk1qTU1DBBeJrg=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkcNG0Li-UUj38QS7cMQYGQJTKm-2qkFfxN1mZcrNifPo2mLJVTynbijmscl2JUV_jATESYP4bDS2hX_6wlyq5-CtcDrAnawzsaQct6BxbJxN_an32kpYKQkaLgPk1qTU1DBBeJrg=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsfnb3HUr9HL2d3-1fnhbYTHdPYiTMXnekgB0z1ZVLlV_WMNYXsUNxh0ydkBiJ6Ed6d-1YusJbE5fDMJ7xn81-MR8Np7Uua04IDSdpNHQo8QtpfNk8WwsMsvmFXHI2-8n-a3Qg=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsfnb3HUr9HL2d3-1fnhbYTHdPYiTMXnekgB0z1ZVLlV_WMNYXsUNxh0ydkBiJ6Ed6d-1YusJbE5fDMJ7xn81-MR8Np7Uua04IDSdpNHQo8QtpfNk8WwsMsvmFXHI2-8n-a3Qg=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxkbear7unI1gP3iBF7gGIC-qcEpakcaVIUnY2XSfKvb7P7kqHn9NGy03t1aa-BbXgE00PqlOnBAJtISfV2CvOa3aJGqbdIhPq5Lvh2bD4GFea06DGhL4Hl_JuBoB_IyuUXxjvGw=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxkbear7unI1gP3iBF7gGIC-qcEpakcaVIUnY2XSfKvb7P7kqHn9NGy03t1aa-BbXgE00PqlOnBAJtISfV2CvOa3aJGqbdIhPq5Lvh2bD4GFea06DGhL4Hl_JuBoB_IyuUXxjvGw=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbsKoxOdOTT3WDyWbNVHxMF_NXLXo5IB2TDwYpsklfvTjyqjdkhc5ccb2McsDMsFz6ehE6LBzZhfPX5Q2RPZqtkvWLnd3aWtQZZU7Ot7HsmPB0fUVqFjDS_9gmbeTO0TC3vcND=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbsKoxOdOTT3WDyWbNVHxMF_NXLXo5IB2TDwYpsklfvTjyqjdkhc5ccb2McsDMsFz6ehE6LBzZhfPX5Q2RPZqtkvWLnd3aWtQZZU7Ot7HsmPB0fUVqFjDS_9gmbeTO0TC3vcND=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5bdg9SGQxv-Y4eBu3tEvHfL6DMfMBRM62wjk2jedwzpCAh5veRDXvKzdzTuZFn3wEyGHVCcj45EQm2eseOA345Za5wH1ffXhkx76ldQCNRaorLa8sfuiQXPyxzEz1qivLCOi4=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5bdg9SGQxv-Y4eBu3tEvHfL6DMfMBRM62wjk2jedwzpCAh5veRDXvKzdzTuZFn3wEyGHVCcj45EQm2eseOA345Za5wH1ffXhkx76ldQCNRaorLa8sfuiQXPyxzEz1qivLCOi4=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkP8ES1mvFJM_51UIwsBZhjo2B2Mbn8lg8bpYVbmB5K00ZLYzKPO1WeRIvKQX6zIPa8y2FGkv6xwtgFXNN3KV7tLrlqcCXfYMqwMVN2WOAwA0hNq2xI8cgSS388wiHHcbZNGkXQ=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkP8ES1mvFJM_51UIwsBZhjo2B2Mbn8lg8bpYVbmB5K00ZLYzKPO1WeRIvKQX6zIPa8y2FGkv6xwtgFXNN3KV7tLrlqcCXfYMqwMVN2WOAwA0hNq2xI8cgSS388wiHHcbZNGkXQ=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzDT76gDwLDS-Ia0kDKMF-L8SrD38U5_flrflMILymJblrHuncA6uVwLXCdVWSghyAv40pt4JDhEaeZQjJox4M8ti7NLtIIcr0EGivqM5mlc2NLv6qQW-6pEiM4kApXgiTJt6-=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzDT76gDwLDS-Ia0kDKMF-L8SrD38U5_flrflMILymJblrHuncA6uVwLXCdVWSghyAv40pt4JDhEaeZQjJox4M8ti7NLtIIcr0EGivqM5mlc2NLv6qQW-6pEiM4kApXgiTJt6-=s10000"
+                }
+            ],
+            "overall_rating": 4.2,
+            "reviews": 76,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 60
+                },
+                {
+                    "stars": 4,
+                    "count": 1
+                },
+                {
+                    "stars": 3,
+                    "count": 0
+                },
+                {
+                    "stars": 2,
+                    "count": 2
+                },
+                {
+                    "stars": 1,
+                    "count": 13
+                }
+            ],
+            "location_rating": 3.0,
+            "reviews_breakdown": [
+                {
+                    "name": "Location",
+                    "description": "Location",
+                    "total_mentioned": 6,
+                    "positive": 5,
+                    "negative": 1,
+                    "neutral": 0,
+                    "category_token": "xyUYpHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cAZwEAzlYM3Q",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=xyUYpHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cAZwEAzlYM3Q&engine=google_hotels_reviews&hl=en&property_token=ChoI5Ybol8v5o_vPARoNL2cvMTF2NXd2dG1xdhAB"
+                },
+                {
+                    "name": "Service",
+                    "description": "Service",
+                    "total_mentioned": 11,
+                    "positive": 7,
+                    "negative": 4,
+                    "neutral": 0,
+                    "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChoI5Ybol8v5o_vPARoNL2cvMTF2NXd2dG1xdhAB"
+                },
+                {
+                    "name": "Property",
+                    "description": "Property",
+                    "total_mentioned": 11,
+                    "positive": 10,
+                    "negative": 1,
+                    "neutral": 0,
+                    "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChoI5Ybol8v5o_vPARoNL2cvMTF2NXd2dG1xdhAB"
+                }
+            ],
+            "amenities": [
+                "Free Wi-Fi",
+                "Free parking",
+                "Air conditioning",
+                "Pet-friendly",
+                "Beach access",
+                "Room service",
+                "Kitchen in some rooms",
+                "Full-service laundry"
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoI5Ybol8v5o_vPARoNL2cvMTF2NXd2dG1xdhAB",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoI5Ybol8v5o_vPARoNL2cvMTF2NXd2dG1xdhAB"
+        },
+        {
+            "type": "hotel",
+            "name": "Sea Dream Lodge",
+            "description": "Bare-bones rooms in a functional hotel offering an international restaurant & complimentary Wi-Fi.",
+            "link": "https://be.aiosell.com/book/ad289c0a79?checkin=2025-12-27&checkout=2025-12-28&noOfGuests=2&noOfRooms=1",
+            "property_token": "ChgIz63u6sfonppwGgwvZy8xeWc0ZmNmY18QAQ",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChgIz63u6sfonppwGgwvZy8xeWc0ZmNmY18QAQ&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.7934856,
+                "longitude": 85.8172338
+            },
+            "check_in_time": "8:00 AM",
+            "check_out_time": "7:00 AM",
+            "rate_per_night": {
+                "lowest": "₹1,951",
+                "extracted_lowest": 1951,
+                "before_taxes_fees": "₹1,848",
+                "extracted_before_taxes_fees": 1848
+            },
+            "total_rate": {
+                "lowest": "₹1,951",
+                "extracted_lowest": 1951,
+                "before_taxes_fees": "₹1,848",
+                "extracted_before_taxes_fees": 1848
+            },
+            "nearby_places": [
+                {
+                    "name": "Swargadwar",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "4 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 30 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Yuaan Multicuisine Restaurant Puri",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "3 min"
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0YK51verfK48LNYtdELXkFpClbgSXR0o8ZnXRmc5BAGuYzDj7xdz774rDJIGijbCKWjR4LY2cnELm6Aef4kBkyLxxgifaCdaiia93u-WWwspYtRJKlKSgqG4HuyAor9l3yX3G=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0YK51verfK48LNYtdELXkFpClbgSXR0o8ZnXRmc5BAGuYzDj7xdz774rDJIGijbCKWjR4LY2cnELm6Aef4kBkyLxxgifaCdaiia93u-WWwspYtRJKlKSgqG4HuyAor9l3yX3G=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9gMocdo45lPOwIVMsIwBfYvxUrSyUUrK3KZsJfhcxRoc--BCZDr-lx7cO4ZOxCzeEPTTZASGMoUPuKj5Mavvmag3LwuAANkmS2VaUdkNQhH42JoPZzeugU9et0yzwsZ00g0xc=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9gMocdo45lPOwIVMsIwBfYvxUrSyUUrK3KZsJfhcxRoc--BCZDr-lx7cO4ZOxCzeEPTTZASGMoUPuKj5Mavvmag3LwuAANkmS2VaUdkNQhH42JoPZzeugU9et0yzwsZ00g0xc=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm-egiPgQpOSrdjaiGgCtVQ7ciSOTOdlAXfDe_XPAGhxmNygbG5TmgrENrKX0PQP6geaaaLa75jJ1IuLf4_VqA8g3YmjjnVXXmsNJJ7K_v42vx6cPZK7wRZSa9DUKGlfBEOWA=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm-egiPgQpOSrdjaiGgCtVQ7ciSOTOdlAXfDe_XPAGhxmNygbG5TmgrENrKX0PQP6geaaaLa75jJ1IuLf4_VqA8g3YmjjnVXXmsNJJ7K_v42vx6cPZK7wRZSa9DUKGlfBEOWA=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk5RNeLO8hlkQgcXnatg-NwwJwM0EFuKJA3Wb3ZqbsuFwSSSBosDg0iMUi4OkXHUCdnVSrbGbO6MX-QRCeRgQCjYnklep_w81GJs2wQmQ2Y3hEZVFSA2xkSagpfGPiKyGB669ww=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk5RNeLO8hlkQgcXnatg-NwwJwM0EFuKJA3Wb3ZqbsuFwSSSBosDg0iMUi4OkXHUCdnVSrbGbO6MX-QRCeRgQCjYnklep_w81GJs2wQmQ2Y3hEZVFSA2xkSagpfGPiKyGB669ww=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlL0kna_5dQGNPuuFODXN9PtARVxw5k4kR-JUXhdeRr7LYfEWx-Bg45Xh-xjvZ_5viDMcdmRsLrJpjSh8bhiS4h2spL_Y41hvpR4mVChKa4QcbWJZz5G073J7jbfqJTAYO8GBU=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlL0kna_5dQGNPuuFODXN9PtARVxw5k4kR-JUXhdeRr7LYfEWx-Bg45Xh-xjvZ_5viDMcdmRsLrJpjSh8bhiS4h2spL_Y41hvpR4mVChKa4QcbWJZz5G073J7jbfqJTAYO8GBU=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmObAj9npfNegokdB3TfA9lNBLm9F1I66dC2U_lvmYPpuoGJ-NBbly34-h4hh5rEVYC6cmtx9VGXZOaXRE58LcntpJfj9G2aWiN4dZ1qGGClVb0TL2T8a3vEuDU7IXjXTXjGbhL=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmObAj9npfNegokdB3TfA9lNBLm9F1I66dC2U_lvmYPpuoGJ-NBbly34-h4hh5rEVYC6cmtx9VGXZOaXRE58LcntpJfj9G2aWiN4dZ1qGGClVb0TL2T8a3vEuDU7IXjXTXjGbhL=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-2LJ9q6SBgRbB5sNIRLFx6jSWPIIPGj3PZNWPop27AC49_D8MEP2VUC8WTlfGZ7jTgS77lSTPxUozzdkXOHj4dfGt8Jym4C_FkqDT9T-KRPfc8PkZI0TT3SP9kbRTrt33jIey=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-2LJ9q6SBgRbB5sNIRLFx6jSWPIIPGj3PZNWPop27AC49_D8MEP2VUC8WTlfGZ7jTgS77lSTPxUozzdkXOHj4dfGt8Jym4C_FkqDT9T-KRPfc8PkZI0TT3SP9kbRTrt33jIey=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIzXL-G29gZiHBhbK5GFDwWAwTFNVUe06fTq5WnfEloK0QgSITjab7S_SxHIc3ytUdDrjH3dvmF9ljK3eno_8PCzRmhqvHwLwbEOhBj_cNw-RR1PtSbhyBK4TyfRcFlXvjrruC=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIzXL-G29gZiHBhbK5GFDwWAwTFNVUe06fTq5WnfEloK0QgSITjab7S_SxHIc3ytUdDrjH3dvmF9ljK3eno_8PCzRmhqvHwLwbEOhBj_cNw-RR1PtSbhyBK4TyfRcFlXvjrruC=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnhpoO_b_W1895uFRrDrLqLfUMfxZ0oEQTK8DvNEoSDRuU6Ok3WGzzeX9baFCkoVAGcB1DbmK6U331yFXvSFuG_ZWPHZV30DsYlBaIQktRfxLBFl2-EWHagefOpMoFqbXQAk_Q=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnhpoO_b_W1895uFRrDrLqLfUMfxZ0oEQTK8DvNEoSDRuU6Ok3WGzzeX9baFCkoVAGcB1DbmK6U331yFXvSFuG_ZWPHZV30DsYlBaIQktRfxLBFl2-EWHagefOpMoFqbXQAk_Q=s10000"
+                }
+            ],
+            "overall_rating": 4.1,
+            "reviews": 1049,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 699
+                },
+                {
+                    "stars": 4,
+                    "count": 81
+                },
+                {
+                    "stars": 3,
+                    "count": 75
+                },
+                {
+                    "stars": 2,
+                    "count": 36
+                },
+                {
+                    "stars": 1,
+                    "count": 158
+                }
+            ],
+            "location_rating": 4.3,
+            "reviews_breakdown": [
+                {
+                    "name": "Property",
+                    "description": "Property",
+                    "total_mentioned": 140,
+                    "positive": 67,
+                    "negative": 62,
+                    "neutral": 11,
+                    "category_token": "PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU&engine=google_hotels_reviews&hl=en&property_token=ChgIz63u6sfonppwGgwvZy8xeWc0ZmNmY18QAQ"
+                },
+                {
+                    "name": "Cleanliness",
+                    "description": "Cleanliness",
+                    "total_mentioned": 54,
+                    "positive": 11,
+                    "negative": 42,
+                    "neutral": 1,
+                    "category_token": "ireVpnica1yRnFiSmp5fVDl5tXNOamJeTmZeanExEzIHACQXD1U",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=ireVpnica1yRnFiSmp5fVDl5tXNOamJeTmZeanExEzIHACQXD1U&engine=google_hotels_reviews&hl=en&property_token=ChgIz63u6sfonppwGgwvZy8xeWc0ZmNmY18QAQ"
+                },
+                {
+                    "name": "Service",
+                    "description": "Service",
+                    "total_mentioned": 91,
+                    "positive": 47,
+                    "negative": 40,
+                    "neutral": 4,
+                    "category_token": "nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw&engine=google_hotels_reviews&hl=en&property_token=ChgIz63u6sfonppwGgwvZy8xeWc0ZmNmY18QAQ"
+                },
+                {
+                    "name": "Bathroom",
+                    "description": "Bathroom and toiletries",
+                    "total_mentioned": 24,
+                    "positive": 2,
+                    "negative": 19,
+                    "neutral": 3,
+                    "category_token": "ygg_b3ica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmox0wqYBAC6zRKr",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=ygg_b3ica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmox0wqYBAC6zRKr&engine=google_hotels_reviews&hl=en&property_token=ChgIz63u6sfonppwGgwvZy8xeWc0ZmNmY18QAQ"
+                },
+                {
+                    "name": "Sleep",
+                    "description": "Sleep",
+                    "total_mentioned": 21,
+                    "positive": 1,
+                    "negative": 20,
+                    "neutral": 0,
+                    "category_token": "qkWVwHica1yRnFiSmp5fVDl5aXBOamoBE4QCAIa4Clk",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=qkWVwHica1yRnFiSmp5fVDl5aXBOamoBE4QCAIa4Clk&engine=google_hotels_reviews&hl=en&property_token=ChgIz63u6sfonppwGgwvZy8xeWc0ZmNmY18QAQ"
+                },
+                {
+                    "name": "Nature",
+                    "description": "Nature and outdoor activities",
+                    "total_mentioned": 37,
+                    "positive": 20,
+                    "negative": 7,
+                    "neutral": 10,
+                    "category_token": "3xjAEHica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmoxwzKINAAIXRQw",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=3xjAEHica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmoxwzKINAAIXRQw&engine=google_hotels_reviews&hl=en&property_token=ChgIz63u6sfonppwGgwvZy8xeWc0ZmNmY18QAQ"
+                }
+            ],
+            "amenities": [
+                "Wi-Fi ($)",
+                "Air conditioning",
+                "Beach access",
+                "Room service",
+                "Full-service laundry",
+                "Business center"
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgIz63u6sfonppwGgwvZy8xeWc0ZmNmY18QAQ",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgIz63u6sfonppwGgwvZy8xeWc0ZmNmY18QAQ"
+        },
+        {
+            "type": "hotel",
+            "name": "SEA CASTLE (HOTEL CUM HOME STAY)",
+            "property_token": "ChoIg7rEzM-Lqrq9ARoNL2cvMTF2bDU3MndxbhAB",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChoIg7rEzM-Lqrq9ARoNL2cvMTF2bDU3MndxbhAB&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.8027679,
+                "longitude": 85.84814759999999
+            },
+            "check_in_time": "8:00 AM",
+            "check_out_time": "7:30 AM",
+            "rate_per_night": {
+                "lowest": "₹2,006",
+                "extracted_lowest": 2006,
+                "before_taxes_fees": "₹1,910",
+                "extracted_before_taxes_fees": 1910
+            },
+            "total_rate": {
+                "lowest": "₹2,006",
+                "extracted_lowest": 2006,
+                "before_taxes_fees": "₹1,910",
+                "extracted_before_taxes_fees": 1910
+            },
+            "nearby_places": [
+                {
+                    "name": "Bedi Hanuman Temple",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "7 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 31 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Honey Fall Restaurant",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "2 min"
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBDDC2APa3abbrMGQelog3z836wU_Nmi73IjiqzyyBneu29bM6wWB-69K3sJhgc2fkO0ibpJfXWr-vaZLEr-iNMG4vcryc9IcyH1tI_9XLTHoDAF3ADh64DjhWq8QIxPxigCw9u4FIrW8=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBDDC2APa3abbrMGQelog3z836wU_Nmi73IjiqzyyBneu29bM6wWB-69K3sJhgc2fkO0ibpJfXWr-vaZLEr-iNMG4vcryc9IcyH1tI_9XLTHoDAF3ADh64DjhWq8QIxPxigCw9u4FIrW8=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn17iV9Iq2dFp_JvOyDvUjdF8Jl4TVlFye5ZSJI2l12E-gJwp6q4Ldkpy3jJYzHfILHG7m5FgKGPdjBbkCIGDTmCgXOtbfkT6BAuWApUIDbPkH2irj6vvg2EM3g_mP8JSpwj2SBwQ=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn17iV9Iq2dFp_JvOyDvUjdF8Jl4TVlFye5ZSJI2l12E-gJwp6q4Ldkpy3jJYzHfILHG7m5FgKGPdjBbkCIGDTmCgXOtbfkT6BAuWApUIDbPkH2irj6vvg2EM3g_mP8JSpwj2SBwQ=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmIUR27ufU4936f-W45akxmhUDTbF-I3l2SIyg_Me5wWz7SG-okgLCs-sJ-GrWojv3A5M3lYIHz_JG7AdZ0dOC9sGRbWwjXjNREMKs11934xo3fLWvc_oFTcpm6dsKkRXaYbacfQ=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmIUR27ufU4936f-W45akxmhUDTbF-I3l2SIyg_Me5wWz7SG-okgLCs-sJ-GrWojv3A5M3lYIHz_JG7AdZ0dOC9sGRbWwjXjNREMKs11934xo3fLWvc_oFTcpm6dsKkRXaYbacfQ=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmg8ANnb8jXbXYaW3dnbd1Hz_xQQQTkUdpMVvJup_V7KLOuLR_mGiwqFVIHOBxvr2h74SybdDqmORFe1VHxVInXariSkUZ0bp7kRYfkGQEhONZgy5xmzLKm_1PLr3uBBTlA7wInBQLDNlEU=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmg8ANnb8jXbXYaW3dnbd1Hz_xQQQTkUdpMVvJup_V7KLOuLR_mGiwqFVIHOBxvr2h74SybdDqmORFe1VHxVInXariSkUZ0bp7kRYfkGQEhONZgy5xmzLKm_1PLr3uBBTlA7wInBQLDNlEU=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmirIDez2MhBVC2N9OgwY1V8ZGZNpYWgSzBsTGg5tojK1nb5Ua3_B1i_Aq5yV3h8l54KnOD-JO5hAS-tChgCRePxL9uiNlbQ7GSWbg3u_0YaUxT2LpAal6HL7Oudyl0viGhpP98=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmirIDez2MhBVC2N9OgwY1V8ZGZNpYWgSzBsTGg5tojK1nb5Ua3_B1i_Aq5yV3h8l54KnOD-JO5hAS-tChgCRePxL9uiNlbQ7GSWbg3u_0YaUxT2LpAal6HL7Oudyl0viGhpP98=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRmVE3ymarwQ6C0S6ipAWk7buaXAa7F_3vSjfm_T-0pavo_865Pu_jtNd-3Tjamtx0La4r96bzwwiNEvFImjfvx9UBlw5oUFELS-71XQ7wwaPX54vwDXryz15CYb8OBC-7F1rt=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRmVE3ymarwQ6C0S6ipAWk7buaXAa7F_3vSjfm_T-0pavo_865Pu_jtNd-3Tjamtx0La4r96bzwwiNEvFImjfvx9UBlw5oUFELS-71XQ7wwaPX54vwDXryz15CYb8OBC-7F1rt=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6Iv9bj2a0uqIKirg-y8dccZvNwTdSWHX7PFwDOWZhER4T3rA1VDzlJE53_yAIH1qcrc7NuMjNapXC-BxZNnCqdjsROh5UDjLVQGdkui8Ls-hyR_Zypfh0653FEaobZ_Ar_wX4qzHlcRdL=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6Iv9bj2a0uqIKirg-y8dccZvNwTdSWHX7PFwDOWZhER4T3rA1VDzlJE53_yAIH1qcrc7NuMjNapXC-BxZNnCqdjsROh5UDjLVQGdkui8Ls-hyR_Zypfh0653FEaobZ_Ar_wX4qzHlcRdL=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlk32TdglfRYYBOjvQvuZvYeSS1Pvub9aRvEUyqfBA9NWxJH3_tQWn4SaXERMffGs_JohTkWMbTfydnOPA89RQg4vaPqsMVq5MDq__ApuyYwqgWFUc76_1NRVSfX1l0IsN5O32b=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlk32TdglfRYYBOjvQvuZvYeSS1Pvub9aRvEUyqfBA9NWxJH3_tQWn4SaXERMffGs_JohTkWMbTfydnOPA89RQg4vaPqsMVq5MDq__ApuyYwqgWFUc76_1NRVSfX1l0IsN5O32b=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsc4vV68Yqi_vGTjISJNMrKZUfhxvBzI1m6jA8HvdKs2fdk_c5zm-FXtfmvdeAuDcgQcMLzSE988xL-TtxIQYbc8rLDVHlPMztdWzNKf-OaDHnOoiqgJNHWmdfmm6tBCi4qTaR=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsc4vV68Yqi_vGTjISJNMrKZUfhxvBzI1m6jA8HvdKs2fdk_c5zm-FXtfmvdeAuDcgQcMLzSE988xL-TtxIQYbc8rLDVHlPMztdWzNKf-OaDHnOoiqgJNHWmdfmm6tBCi4qTaR=s10000"
+                }
+            ],
+            "overall_rating": 4,
+            "reviews": 65,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 35
+                },
+                {
+                    "stars": 4,
+                    "count": 15
+                },
+                {
+                    "stars": 3,
+                    "count": 2
+                },
+                {
+                    "stars": 2,
+                    "count": 3
+                },
+                {
+                    "stars": 1,
+                    "count": 10
+                }
+            ],
+            "location_rating": 3.0,
+            "reviews_breakdown": [
+                {
+                    "name": "Nature",
+                    "description": "Nature and outdoor activities",
+                    "total_mentioned": 8,
+                    "positive": 8,
+                    "negative": 0,
+                    "neutral": 0,
+                    "category_token": "3xjAEHica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmoxwzKINAAIXRQw",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=3xjAEHica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmoxwzKINAAIXRQw&engine=google_hotels_reviews&hl=en&property_token=ChoIg7rEzM-Lqrq9ARoNL2cvMTF2bDU3MndxbhAB"
+                },
+                {
+                    "name": "Service",
+                    "description": "Service",
+                    "total_mentioned": 8,
+                    "positive": 6,
+                    "negative": 2,
+                    "neutral": 0,
+                    "category_token": "nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw&engine=google_hotels_reviews&hl=en&property_token=ChoIg7rEzM-Lqrq9ARoNL2cvMTF2bDU3MndxbhAB"
+                },
+                {
+                    "name": "Cleanliness",
+                    "description": "Cleanliness",
+                    "total_mentioned": 6,
+                    "positive": 5,
+                    "negative": 1,
+                    "neutral": 0,
+                    "category_token": "3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M&engine=google_hotels_reviews&hl=en&property_token=ChoIg7rEzM-Lqrq9ARoNL2cvMTF2bDU3MndxbhAB"
+                },
+                {
+                    "name": "Property",
+                    "description": "Property",
+                    "total_mentioned": 9,
+                    "positive": 8,
+                    "negative": 1,
+                    "neutral": 0,
+                    "category_token": "PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU&engine=google_hotels_reviews&hl=en&property_token=ChoIg7rEzM-Lqrq9ARoNL2cvMTF2bDU3MndxbhAB"
+                }
+            ],
+            "amenities": [
+                "Breakfast ($)",
+                "Free Wi-Fi",
+                "Free parking",
+                "Air conditioning",
+                "Beach access",
+                "Room service",
+                "Kitchen in some rooms",
+                "Full-service laundry",
+                "Smoke-free property"
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIg7rEzM-Lqrq9ARoNL2cvMTF2bDU3MndxbhAB",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIg7rEzM-Lqrq9ARoNL2cvMTF2bDU3MndxbhAB"
+        },
+        {
+            "type": "hotel",
+            "name": "Hotel Park Lagoon",
+            "description": "Bright, simple rooms in a straightforward hotel by the beach, plus Wi-Fi & breakfast.",
+            "link": "http://www.parklagoon.in/",
+            "property_token": "ChkI3NvvnYLYkP5sGg0vZy8xMWNqcGMycjhqEAE",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChkI3NvvnYLYkP5sGg0vZy8xMWNqcGMycjhqEAE&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.7992684,
+                "longitude": 85.8347818
+            },
+            "check_in_time": "9:00 AM",
+            "check_out_time": "8:00 AM",
+            "rate_per_night": {
+                "lowest": "₹2,098",
+                "extracted_lowest": 2098,
+                "before_taxes_fees": "₹1,961",
+                "extracted_before_taxes_fees": 1961
+            },
+            "total_rate": {
+                "lowest": "₹2,098",
+                "extracted_lowest": 2098,
+                "before_taxes_fees": "₹1,961",
+                "extracted_before_taxes_fees": 1961
+            },
+            "nearby_places": [
+                {
+                    "name": "Blue Flag Beach",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "7 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 26 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Nimantran",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "5 min"
+                        }
+                    ]
+                }
+            ],
+            "hotel_class": "3-star hotel",
+            "extracted_hotel_class": 3,
+            "images": [
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnEPr2Umr6IWbndvMkbe_UEKO6NqZajm8rxP58T4sRxhjRD3z8rcvxanivE1PYaqveMVWdXtHSsTz6IGAORYKP9QhP-0ACoZeJ1SMrbq-814OlJqUAGYTpnpqCPfa-pi5V4D3yQ=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnEPr2Umr6IWbndvMkbe_UEKO6NqZajm8rxP58T4sRxhjRD3z8rcvxanivE1PYaqveMVWdXtHSsTz6IGAORYKP9QhP-0ACoZeJ1SMrbq-814OlJqUAGYTpnpqCPfa-pi5V4D3yQ=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnDwFTey_USXjt3lSJbiR4mohGs9p5sC9BWLT4A_ASYxp2R4ebgNY3OreKrSua_Rct3F3vDgg16YgUl9JsW7a2RgpmuQ7sfcliy4pVX79nNHIGO1sRZuDEyd4RZrdpmAHjeJff8=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnDwFTey_USXjt3lSJbiR4mohGs9p5sC9BWLT4A_ASYxp2R4ebgNY3OreKrSua_Rct3F3vDgg16YgUl9JsW7a2RgpmuQ7sfcliy4pVX79nNHIGO1sRZuDEyd4RZrdpmAHjeJff8=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQv9EHtnLtLWAVJb4hykD1RvmZOI4PDllQEhEk7NpoycD6cS_Q4_z0xSbu8I4IEVi8BJ_8Tg9glNatkwuFA5sDKSPzcetWAkvb_QW8rAYq_NS2ynu4QctxqwdidBL4oS1WtvjI5vyvZZFB=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQv9EHtnLtLWAVJb4hykD1RvmZOI4PDllQEhEk7NpoycD6cS_Q4_z0xSbu8I4IEVi8BJ_8Tg9glNatkwuFA5sDKSPzcetWAkvb_QW8rAYq_NS2ynu4QctxqwdidBL4oS1WtvjI5vyvZZFB=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbD_HPap87dl5bfWamNmpAWI4VzzD4wiVzqRN5RKzmlmF_jHygTll_F-jt13FXqd2aceNIj4bRCKVxyjHMGrDd2ArjqezHFsrfisjbKqa5mqKITgK-jxsQ25EQEyZVnl7pC_8w=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbD_HPap87dl5bfWamNmpAWI4VzzD4wiVzqRN5RKzmlmF_jHygTll_F-jt13FXqd2aceNIj4bRCKVxyjHMGrDd2ArjqezHFsrfisjbKqa5mqKITgK-jxsQ25EQEyZVnl7pC_8w=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlngMetwzJIbSY7H7aqcYIJJ6poojDyurYmwcx94C1KGb645v7ro4Y-hWem667rhVO2ECWrQq84hwqW-eNQcrK7FIVRU4Lk12rKUpTyPVAsSQ_gPnFJbPd5FKRMr6ZuUVSlskuw=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlngMetwzJIbSY7H7aqcYIJJ6poojDyurYmwcx94C1KGb645v7ro4Y-hWem667rhVO2ECWrQq84hwqW-eNQcrK7FIVRU4Lk12rKUpTyPVAsSQ_gPnFJbPd5FKRMr6ZuUVSlskuw=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjDN1cBAHfAe2jTGrZmb18NX89F9UPP-xl4LjnPEppzwcYCU8jgedNs5ng6AtvrcHikrfrj_EA8DQfHLIRYqnxioC2smqlDtv3sfyXBSA1_deaInMXpcggxPyS3bd1h-SeCPQ=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjDN1cBAHfAe2jTGrZmb18NX89F9UPP-xl4LjnPEppzwcYCU8jgedNs5ng6AtvrcHikrfrj_EA8DQfHLIRYqnxioC2smqlDtv3sfyXBSA1_deaInMXpcggxPyS3bd1h-SeCPQ=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlaifWwhUsxoXAah1agoOoui50k2d9eVy3zygDcFyU3E9_QuLqlmv7CYMvREupVc7jr9wRnsHECNVGNjb3BVNbyQUPcUrJXHX4xD9ndcJI84yY8bSfZQEN9LwzYZ61WY1e3kJDX=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlaifWwhUsxoXAah1agoOoui50k2d9eVy3zygDcFyU3E9_QuLqlmv7CYMvREupVc7jr9wRnsHECNVGNjb3BVNbyQUPcUrJXHX4xD9ndcJI84yY8bSfZQEN9LwzYZ61WY1e3kJDX=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/proxy/DCYmnXBk1bVa0tC_HyDAeZ-UAdp7kqjGu2Ux4w80an9LcB0Sh4RVMpovDkdf7BuAxUM4xz85Rt6l9NzhaozZVRkmP9qkMe-U3-86cc-IvtN0_8AmDRkEa0umi-nK02hdzH0uDEqpPUQ_qbxOpFFPkTXDi7ZXYg=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://cdn.worldota.net/t/1024x768/content/16/54/16543e4e2f0d4f5ed1073d1ad8300149e85223e1.jpeg"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkB4H89NbZ9DIGqU4SuPxEF_kEgxOckqyfdmM1Ab2_-YqOpPFua3KrgWvfmjgQ-I8pdxcqChjPezQsfbXOH_X9nmSLejHuwhFHJSd5UAmVfJNbgXM2NGu0hr7tgieo6feCWZrA=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkB4H89NbZ9DIGqU4SuPxEF_kEgxOckqyfdmM1Ab2_-YqOpPFua3KrgWvfmjgQ-I8pdxcqChjPezQsfbXOH_X9nmSLejHuwhFHJSd5UAmVfJNbgXM2NGu0hr7tgieo6feCWZrA=s10000"
+                }
+            ],
+            "overall_rating": 3.5,
+            "reviews": 771,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 260
+                },
+                {
+                    "stars": 4,
+                    "count": 180
+                },
+                {
+                    "stars": 3,
+                    "count": 136
+                },
+                {
+                    "stars": 2,
+                    "count": 67
+                },
+                {
+                    "stars": 1,
+                    "count": 128
+                }
+            ],
+            "location_rating": 4.2,
+            "reviews_breakdown": [
+                {
+                    "name": "Nature",
+                    "description": "Nature and outdoor activities",
+                    "total_mentioned": 84,
+                    "positive": 60,
+                    "negative": 8,
+                    "neutral": 16,
+                    "category_token": "2kxK7Hica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmox4zKINAAIZRQx",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=2kxK7Hica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmox4zKINAAIZRQx&engine=google_hotels_reviews&hl=en&property_token=ChkI3NvvnYLYkP5sGg0vZy8xMWNqcGMycjhqEAE"
+                },
+                {
+                    "name": "Location",
+                    "description": "Location",
+                    "total_mentioned": 95,
+                    "positive": 60,
+                    "negative": 15,
+                    "neutral": 20,
+                    "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChkI3NvvnYLYkP5sGg0vZy8xMWNqcGMycjhqEAE"
+                },
+                {
+                    "name": "Service",
+                    "description": "Service",
+                    "total_mentioned": 139,
+                    "positive": 67,
+                    "negative": 66,
+                    "neutral": 6,
+                    "category_token": "nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw&engine=google_hotels_reviews&hl=en&property_token=ChkI3NvvnYLYkP5sGg0vZy8xMWNqcGMycjhqEAE"
+                },
+                {
+                    "name": "Property",
+                    "description": "Property",
+                    "total_mentioned": 148,
+                    "positive": 81,
+                    "negative": 53,
+                    "neutral": 14,
+                    "category_token": "PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU&engine=google_hotels_reviews&hl=en&property_token=ChkI3NvvnYLYkP5sGg0vZy8xMWNqcGMycjhqEAE"
+                },
+                {
+                    "name": "Cleanliness",
+                    "description": "Cleanliness",
+                    "total_mentioned": 64,
+                    "positive": 22,
+                    "negative": 36,
+                    "neutral": 6,
+                    "category_token": "3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M&engine=google_hotels_reviews&hl=en&property_token=ChkI3NvvnYLYkP5sGg0vZy8xMWNqcGMycjhqEAE"
+                },
+                {
+                    "name": "Dining",
+                    "description": "Food and Beverage",
+                    "total_mentioned": 39,
+                    "positive": 20,
+                    "negative": 16,
+                    "neutral": 3,
+                    "category_token": "DgnoGHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoqwzKXzLzMvHQAKAQO5w",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=DgnoGHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoqwzKXzLzMvHQAKAQO5w&engine=google_hotels_reviews&hl=en&property_token=ChkI3NvvnYLYkP5sGg0vZy8xMWNqcGMycjhqEAE"
+                }
+            ],
+            "amenities": [
+                "Breakfast ($)",
+                "Free Wi-Fi",
+                "Air conditioning",
+                "Beach access",
+                "Restaurant",
+                "Room service",
+                "Kitchen in some rooms",
+                "Airport shuttle",
+                "Full-service laundry",
+                "Accessible",
+                "Business center",
+                "Kid-friendly"
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI3NvvnYLYkP5sGg0vZy8xMWNqcGMycjhqEAE",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI3NvvnYLYkP5sGg0vZy8xMWNqcGMycjhqEAE"
+        },
+        {
+            "type": "hotel",
+            "name": "Hotel Arya Palace",
+            "description": "Unassuming hotel near Puri Sea Beach, offering no-nonsense rooms & a vegetarian restaurant.",
+            "link": "http://www.aryagroupofhotels.com/",
+            "property_token": "ChoIpv_ZwL7z0e7-ARoNL2cvMTFiNjM3XzcxZBAB",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChoIpv_ZwL7z0e7-ARoNL2cvMTFiNjM3XzcxZBAB&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.802623999999998,
+                "longitude": 85.84100000000001
+            },
+            "check_in_time": "3:00 PM",
+            "check_out_time": "12:00 PM",
+            "rate_per_night": {
+                "lowest": "₹2,123",
+                "extracted_lowest": 2123,
+                "before_taxes_fees": "₹1,979",
+                "extracted_before_taxes_fees": 1979
+            },
+            "total_rate": {
+                "lowest": "₹2,123",
+                "extracted_lowest": 2123,
+                "before_taxes_fees": "₹1,979",
+                "extracted_before_taxes_fees": 1979
+            },
+            "nearby_places": [
+                {
+                    "name": "Bedi Hanuman Temple",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "6 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 27 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Smoke House",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "1 min"
+                        }
+                    ]
+                }
+            ],
+            "hotel_class": "3-star hotel",
+            "extracted_hotel_class": 3,
+            "images": [
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksYsYVfNdqY3MO1MP2F0jak-PJuZ4_ejtDFxjw29HMeksghhI5rXLqWHvz4OhsWZPLRb_uZc5aF9sDtHA0DzElNQv_SASZoeasaUEwF36XQoQk8EksHF9T9Crrisv03Agdl7Y78Q=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksYsYVfNdqY3MO1MP2F0jak-PJuZ4_ejtDFxjw29HMeksghhI5rXLqWHvz4OhsWZPLRb_uZc5aF9sDtHA0DzElNQv_SASZoeasaUEwF36XQoQk8EksHF9T9Crrisv03Agdl7Y78Q=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlfuHO3oYSIbaylUYy8LR4Fc037SRvn96eUUBXZd2RWnvIw554SVZuJ7vN6e56h9p207D7cK4JaloN1W_ZK4vqbc5XVZl7tQgMMOC3-0tI1VDP7AZA7m5awEpzmdouGKpA1J5gsAg=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlfuHO3oYSIbaylUYy8LR4Fc037SRvn96eUUBXZd2RWnvIw554SVZuJ7vN6e56h9p207D7cK4JaloN1W_ZK4vqbc5XVZl7tQgMMOC3-0tI1VDP7AZA7m5awEpzmdouGKpA1J5gsAg=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl4ajeFUfTm0XOhT1lwfnDq8V0zOCftgkUoj8X-Hz2vjJPVeHNUnXhnxamvM7AxQLsdVyne5M5oNpVFM5NxERMFgNrNYS69OULdp41wwHHN7AUdYX2qRhqiI1k4xljvRmLriHse=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl4ajeFUfTm0XOhT1lwfnDq8V0zOCftgkUoj8X-Hz2vjJPVeHNUnXhnxamvM7AxQLsdVyne5M5oNpVFM5NxERMFgNrNYS69OULdp41wwHHN7AUdYX2qRhqiI1k4xljvRmLriHse=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlPMyBomJ76mHsyA8GILnPNLbga2ohPlHDRJbFy1uk1YG8SSaerC1QSSeJ4YfUlT46fWTVy9Ru7KxXu1T0xScflOndugdmAJwAAw636i-RsYyLQa0oxiCPgnhHD68G9BC38nKHH=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlPMyBomJ76mHsyA8GILnPNLbga2ohPlHDRJbFy1uk1YG8SSaerC1QSSeJ4YfUlT46fWTVy9Ru7KxXu1T0xScflOndugdmAJwAAw636i-RsYyLQa0oxiCPgnhHD68G9BC38nKHH=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWllpupyqo0AkHcx8WxsB-Rfr-Iqpk0VvO5a4ZhGkfn84sBNHvYtMmU03yTxXu7zJIc5GKs468Jk4jr0KwEVTDclF3nSSzxFsp_3E1crZP1O0EGzPgHpAJFyWoPQFMu1g0TV4AIq=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWllpupyqo0AkHcx8WxsB-Rfr-Iqpk0VvO5a4ZhGkfn84sBNHvYtMmU03yTxXu7zJIc5GKs468Jk4jr0KwEVTDclF3nSSzxFsp_3E1crZP1O0EGzPgHpAJFyWoPQFMu1g0TV4AIq=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWntYKJDoNGakZ-TR73bLN81i3ezI8RwvXw-9bcce3v9pYG5bHCMozbI7S1FRksRTbE-TVqEtbrKFSf6aMCs9tVLPY6P2FNTajLwYy4kDmzSGXWTwuO9A9cbxhDK4fo3M56e8MiH=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWntYKJDoNGakZ-TR73bLN81i3ezI8RwvXw-9bcce3v9pYG5bHCMozbI7S1FRksRTbE-TVqEtbrKFSf6aMCs9tVLPY6P2FNTajLwYy4kDmzSGXWTwuO9A9cbxhDK4fo3M56e8MiH=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlA6tKN15eFOlL525ewrVtOf-yq78WTwrLVcYp752b6TTrQGyoZhBmVD9Jk3dGOzU8kmGOt55FM7IA-CBB1VTjn_BTDICokm7rpAehyuyA58zEteLe0ZHPvBksGd1c73anEZ17D=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlA6tKN15eFOlL525ewrVtOf-yq78WTwrLVcYp752b6TTrQGyoZhBmVD9Jk3dGOzU8kmGOt55FM7IA-CBB1VTjn_BTDICokm7rpAehyuyA58zEteLe0ZHPvBksGd1c73anEZ17D=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmcR_Oc7k6mqkt7jfdheokar52Pzjd90OjcYB0PV1xmhqK5pPi7TCdGtLB2JCEcI_U_dUOMkDp9MU1BxZscvC8gWBTURcQsCJKgi30n69ZAdXWyw6YJ8D0V79P57Ovfkk_HajY=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmcR_Oc7k6mqkt7jfdheokar52Pzjd90OjcYB0PV1xmhqK5pPi7TCdGtLB2JCEcI_U_dUOMkDp9MU1BxZscvC8gWBTURcQsCJKgi30n69ZAdXWyw6YJ8D0V79P57Ovfkk_HajY=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn0tnFOSqLBEd79jKxJ61B46u-a4R_x6166IkH3bci0oqGn9VV1_0IU4wUlfVicJ83PMX2evcXgwS-NKsN985NHiS0UiA9TW92dok_LcOXPyXncaAHHSsh9t8DGwXdOVecIBkmT=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn0tnFOSqLBEd79jKxJ61B46u-a4R_x6166IkH3bci0oqGn9VV1_0IU4wUlfVicJ83PMX2evcXgwS-NKsN985NHiS0UiA9TW92dok_LcOXPyXncaAHHSsh9t8DGwXdOVecIBkmT=s10000"
+                }
+            ],
+            "overall_rating": 3.5,
+            "reviews": 616,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 190
+                },
+                {
+                    "stars": 4,
+                    "count": 154
+                },
+                {
+                    "stars": 3,
+                    "count": 132
+                },
+                {
+                    "stars": 2,
+                    "count": 57
+                },
+                {
+                    "stars": 1,
+                    "count": 83
+                }
+            ],
+            "location_rating": 3.6,
+            "reviews_breakdown": [
+                {
+                    "name": "Property",
+                    "description": "Property",
+                    "total_mentioned": 94,
+                    "positive": 49,
+                    "negative": 38,
+                    "neutral": 7,
+                    "category_token": "PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU&engine=google_hotels_reviews&hl=en&property_token=ChoIpv_ZwL7z0e7-ARoNL2cvMTFiNjM3XzcxZBAB"
+                },
+                {
+                    "name": "Service",
+                    "description": "Service",
+                    "total_mentioned": 70,
+                    "positive": 22,
+                    "negative": 45,
+                    "neutral": 3,
+                    "category_token": "xA4l7Xica1yRnFiSmp5fVDl5eXBqUVlmcioTjAEAtYgMDQ",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=xA4l7Xica1yRnFiSmp5fVDl5eXBqUVlmcioTjAEAtYgMDQ&engine=google_hotels_reviews&hl=en&property_token=ChoIpv_ZwL7z0e7-ARoNL2cvMTFiNjM3XzcxZBAB"
+                },
+                {
+                    "name": "Nature",
+                    "description": "Nature and outdoor activities",
+                    "total_mentioned": 25,
+                    "positive": 15,
+                    "negative": 3,
+                    "neutral": 7,
+                    "category_token": "2kxK7Hica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmox4zKINAAIZRQx",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=2kxK7Hica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmox4zKINAAIZRQx&engine=google_hotels_reviews&hl=en&property_token=ChoIpv_ZwL7z0e7-ARoNL2cvMTFiNjM3XzcxZBAB"
+                },
+                {
+                    "name": "Location",
+                    "description": "Location",
+                    "total_mentioned": 33,
+                    "positive": 23,
+                    "negative": 6,
+                    "neutral": 4,
+                    "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChoIpv_ZwL7z0e7-ARoNL2cvMTFiNjM3XzcxZBAB"
+                },
+                {
+                    "name": "Cleanliness",
+                    "description": "Cleanliness",
+                    "total_mentioned": 36,
+                    "positive": 8,
+                    "negative": 28,
+                    "neutral": 0,
+                    "category_token": "ireVpnica1yRnFiSmp5fVDl5tXNOamJeTmZeanExEzIHACQXD1U",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=ireVpnica1yRnFiSmp5fVDl5tXNOamJeTmZeanExEzIHACQXD1U&engine=google_hotels_reviews&hl=en&property_token=ChoIpv_ZwL7z0e7-ARoNL2cvMTFiNjM3XzcxZBAB"
+                },
+                {
+                    "name": "Bathroom",
+                    "description": "Bathroom and toiletries",
+                    "total_mentioned": 19,
+                    "positive": 0,
+                    "negative": 18,
+                    "neutral": 1,
+                    "category_token": "ygg_b3ica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmox0wqYBAC6zRKr",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=ygg_b3ica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmox0wqYBAC6zRKr&engine=google_hotels_reviews&hl=en&property_token=ChoIpv_ZwL7z0e7-ARoNL2cvMTFiNjM3XzcxZBAB"
+                }
+            ],
+            "amenities": [
+                "Breakfast ($)",
+                "Free Wi-Fi",
+                "Free parking",
+                "Pool",
+                "Air conditioning",
+                "Beach access",
+                "Restaurant",
+                "Room service",
+                "Airport shuttle",
+                "Full-service laundry",
+                "Accessible",
+                "Kid-friendly"
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIpv_ZwL7z0e7-ARoNL2cvMTFiNjM3XzcxZBAB",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIpv_ZwL7z0e7-ARoNL2cvMTFiNjM3XzcxZBAB"
+        },
+        {
+            "type": "hotel",
+            "name": "Sadhana Homestay",
+            "property_token": "ChkI7uH0o7-d7dBPGg0vZy8xMXh6am45cTU1EAE",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChkI7uH0o7-d7dBPGg0vZy8xMXh6am45cTU1EAE&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.8028926,
+                "longitude": 85.8098948
+            },
+            "check_in_time": "2:00 PM",
+            "check_out_time": "12:00 PM",
+            "rate_per_night": {
+                "lowest": "₹2,360",
+                "extracted_lowest": 2360,
+                "before_taxes_fees": "₹2,213",
+                "extracted_before_taxes_fees": 2213
+            },
+            "total_rate": {
+                "lowest": "₹2,360",
+                "extracted_lowest": 2360,
+                "before_taxes_fees": "₹2,213",
+                "extracted_before_taxes_fees": 2213
+            },
+            "nearby_places": [
+                {
+                    "name": "Swargadwar",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "9 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 31 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "The Fisherman's Kitchen Bar and Restaurant",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "9 min"
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkA5jFc7aKQTosIIin78bSDnOhYOUUQSuW5dAMquozJqjNURmvNNh-6h4nA-19z380rfOp9OH7ba0aBPcVaFR-vFaEj_NFxPmrcTfetuEKrIR1L5gHUmzn8Ulx6n9hYuwTPhXZ-8qo9tESj=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkA5jFc7aKQTosIIin78bSDnOhYOUUQSuW5dAMquozJqjNURmvNNh-6h4nA-19z380rfOp9OH7ba0aBPcVaFR-vFaEj_NFxPmrcTfetuEKrIR1L5gHUmzn8Ulx6n9hYuwTPhXZ-8qo9tESj=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtGsfwqZIy8mVwOXpAoVO7qkXyUK5kwS6Qd1-t-WR9smeGXkPBoC1lvNtXGj9lj8Z01UCY6WEc1nszW7p76AJ04sjg4Nt9ls1Gm1WsLyLOi3NbLtf0JFNs8d5-gjFLxgXmmLJet6fq887O=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtGsfwqZIy8mVwOXpAoVO7qkXyUK5kwS6Qd1-t-WR9smeGXkPBoC1lvNtXGj9lj8Z01UCY6WEc1nszW7p76AJ04sjg4Nt9ls1Gm1WsLyLOi3NbLtf0JFNs8d5-gjFLxgXmmLJet6fq887O=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkyWdffjSwOWMP3SBjX0csR-Hz2tBgCjZ3d-ecqvnTW823n6yimZimHoJifcQrmRxsE9uktNmzIBnh5n0conpkrCyvv6OjYlickI84K5ITUQJsp_ekvgaaMaRl2vzW9ZDI8oSFe5fVz3Dl2=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkyWdffjSwOWMP3SBjX0csR-Hz2tBgCjZ3d-ecqvnTW823n6yimZimHoJifcQrmRxsE9uktNmzIBnh5n0conpkrCyvv6OjYlickI84K5ITUQJsp_ekvgaaMaRl2vzW9ZDI8oSFe5fVz3Dl2=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlrqa93zoeb2w-3PqKKP_5k5xOuyRKU_S9yki8E_aK_3GGWsU1ur4rlY0nWEgYkaEO58odj0IKODwF7Ij6--UMzmwmZQno5TCYu6Tfv-mnEFcEN36ZskwBCX0tLGszBiM0Fm2aHzW5XH8Y=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlrqa93zoeb2w-3PqKKP_5k5xOuyRKU_S9yki8E_aK_3GGWsU1ur4rlY0nWEgYkaEO58odj0IKODwF7Ij6--UMzmwmZQno5TCYu6Tfv-mnEFcEN36ZskwBCX0tLGszBiM0Fm2aHzW5XH8Y=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlVwjKCINBy6TlEL0FQMhczk1nB802rTlF7suoSvnOfLaL-PHcKTSNLn4AFnkjYxtLkEUS82yaBBkZPy-DKIJW61Flt0AHNf-o7bOtvVP_UqWZpmgfbUngWE2PrT9jpAJzhj1MZQ6wI75hh=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlVwjKCINBy6TlEL0FQMhczk1nB802rTlF7suoSvnOfLaL-PHcKTSNLn4AFnkjYxtLkEUS82yaBBkZPy-DKIJW61Flt0AHNf-o7bOtvVP_UqWZpmgfbUngWE2PrT9jpAJzhj1MZQ6wI75hh=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkgNQnya16ZFo83Y0xeMESvYq5Da2VfjqMtBHQ2Hr5pmiC_ymMIrQyL4eE6z-n3uP_WGmpmzpp8zIGgyiGb4VELrWL9_lTg8T149KiSiRNw66JkYSok4b01PbSY2lHucISJor3ug--k96A=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkgNQnya16ZFo83Y0xeMESvYq5Da2VfjqMtBHQ2Hr5pmiC_ymMIrQyL4eE6z-n3uP_WGmpmzpp8zIGgyiGb4VELrWL9_lTg8T149KiSiRNw66JkYSok4b01PbSY2lHucISJor3ug--k96A=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnazMvaMBJmRnuoid9DKIiGZk06lk5ThnCTxEJAiQBjLBuN2-iYjhhF-hSt6ubEmuNxtR2v2-bEQjULgGnqEzMur38ZIzL7CTyPjtsxUKfNeBapbgMqf8T1gEykD_w5ltMPPr3w4zjyP8uA=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnazMvaMBJmRnuoid9DKIiGZk06lk5ThnCTxEJAiQBjLBuN2-iYjhhF-hSt6ubEmuNxtR2v2-bEQjULgGnqEzMur38ZIzL7CTyPjtsxUKfNeBapbgMqf8T1gEykD_w5ltMPPr3w4zjyP8uA=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8NIFr2W1g3eZaI2BF0mKHicqZ6TKZA_5-AmvJxkBWfTDvrDtgN9dgTtDvQoaBIhNb46eRZKW-dNBxZ2r54xPGYWNNpOtE6mZb4CM3iVTHzdfQ4tZs1tfvjzM3l8EMWTob8Km8Ax5W5yU=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8NIFr2W1g3eZaI2BF0mKHicqZ6TKZA_5-AmvJxkBWfTDvrDtgN9dgTtDvQoaBIhNb46eRZKW-dNBxZ2r54xPGYWNNpOtE6mZb4CM3iVTHzdfQ4tZs1tfvjzM3l8EMWTob8Km8Ax5W5yU=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmYNtX0vkdZX22hxDCTL5wKGuZygdBdA7W7SymmpYp1bvV1QFtG0wENqhr_ytc4QEUPDGr74DRsAejEBZ7HAmQYaaP4w6WornKWp9jcKbKWurkKNIZcrQpQlm9i9-Ka_aLL7NA8Iv1lBTPi=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmYNtX0vkdZX22hxDCTL5wKGuZygdBdA7W7SymmpYp1bvV1QFtG0wENqhr_ytc4QEUPDGr74DRsAejEBZ7HAmQYaaP4w6WornKWp9jcKbKWurkKNIZcrQpQlm9i9-Ka_aLL7NA8Iv1lBTPi=s10000"
+                }
+            ],
+            "overall_rating": 4.8,
+            "reviews": 30,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 26
+                },
+                {
+                    "stars": 4,
+                    "count": 2
+                },
+                {
+                    "stars": 3,
+                    "count": 1
+                },
+                {
+                    "stars": 2,
+                    "count": 1
+                },
+                {
+                    "stars": 1,
+                    "count": 0
+                }
+            ],
+            "location_rating": 3.6,
+            "amenities": [
+                "Free Wi-Fi",
+                "Free parking",
+                "Air conditioning",
+                "Room service",
+                "Airport shuttle",
+                "Full-service laundry",
+                "Accessible"
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI7uH0o7-d7dBPGg0vZy8xMXh6am45cTU1EAE",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI7uH0o7-d7dBPGg0vZy8xMXh6am45cTU1EAE"
+        },
+        {
+            "type": "hotel",
+            "name": "Hotel Dolphin Puri",
+            "description": "Unpretentious hotel near a beach, offering no-nonsense rooms & a modest restaurant.",
+            "link": "http://www.hoteldolphin.in/",
+            "property_token": "ChoI2Kfm-qnc7-ruARoNL2cvMTF2NDhydmRtaxAB",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChoI2Kfm-qnc7-ruARoNL2cvMTF2NDhydmRtaxAB&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.793504499999997,
+                "longitude": 85.81566939999999
+            },
+            "check_in_time": "2:00 PM",
+            "check_out_time": "12:00 PM",
+            "rate_per_night": {
+                "lowest": "₹2,520",
+                "extracted_lowest": 2520,
+                "before_taxes_fees": "₹2,400",
+                "extracted_before_taxes_fees": 2400
+            },
+            "total_rate": {
+                "lowest": "₹2,520",
+                "extracted_lowest": 2520,
+                "before_taxes_fees": "₹2,400",
+                "extracted_before_taxes_fees": 2400
+            },
+            "nearby_places": [
+                {
+                    "name": "Swargadwar",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "4 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 31 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Song of Bengal restaurant at Hotel New Sea Hawk Puri",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "2 min"
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkByz4KxKrMeh4tjsm_LgHiLg4h4-QOw8LXulX3220MTwFwIzjVuPVKSdbcz6Db54k6ZNnIz6cXkwVIbWsqhkQ4WPGy2tl48ORfpvD3MjNP_RL83VXkoPaKAolD7qsKGDA-LexASNseVm0=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkByz4KxKrMeh4tjsm_LgHiLg4h4-QOw8LXulX3220MTwFwIzjVuPVKSdbcz6Db54k6ZNnIz6cXkwVIbWsqhkQ4WPGy2tl48ORfpvD3MjNP_RL83VXkoPaKAolD7qsKGDA-LexASNseVm0=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkvH4UEO285twywj4VNuoMeRrIjYdRQTkqEobtZz5cxW3PYNrqaHlhqpmAAVlxwtqsShAzdN5A0a0-6FZ0G7a_ewmpJ4DdGn7SGE1YTPOges8gcCUgZHpp2ZwQYCTUpfHpSoAoz=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkvH4UEO285twywj4VNuoMeRrIjYdRQTkqEobtZz5cxW3PYNrqaHlhqpmAAVlxwtqsShAzdN5A0a0-6FZ0G7a_ewmpJ4DdGn7SGE1YTPOges8gcCUgZHpp2ZwQYCTUpfHpSoAoz=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDt2keglaH3uKNYLZyt3G55SVCyujwcoJELXiEvly1gjKVh8GpajonK1bBK06M1a6XaSfpi_wtyU4uhbCQWPUJjmsDHf3emDfiV80tOHXB4Q_a_tgksxq2XBAO-cdVrjw2Syx4E3k7-_DE=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDt2keglaH3uKNYLZyt3G55SVCyujwcoJELXiEvly1gjKVh8GpajonK1bBK06M1a6XaSfpi_wtyU4uhbCQWPUJjmsDHf3emDfiV80tOHXB4Q_a_tgksxq2XBAO-cdVrjw2Syx4E3k7-_DE=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnE8DLKohVloLDutpDOoWTXH4TuM-iFLarYSwv_gUldMqfVa8ZG2e4w9uIuHd3DPqUfiblqCLHmsI2U7Bzky-DBi6dr6-0EnvNwaM9Xyb89xusGWFYo4h_8xPgzoHwCFIE_wlEr4a-HJ6RT=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnE8DLKohVloLDutpDOoWTXH4TuM-iFLarYSwv_gUldMqfVa8ZG2e4w9uIuHd3DPqUfiblqCLHmsI2U7Bzky-DBi6dr6-0EnvNwaM9Xyb89xusGWFYo4h_8xPgzoHwCFIE_wlEr4a-HJ6RT=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBYhtngBMAwfRllU13T7KD5AtxTH34GLxxtFk5uXwR_HbpbSIK_hPX1-KMWS9NdjqgO6r6Jq-yNb88NvYMDWFdh1RBUXL_1RnS5PB8AOnzWFQRNoFF99ElWYgsJFvSLzeSR-_-C1qOf1ra=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBYhtngBMAwfRllU13T7KD5AtxTH34GLxxtFk5uXwR_HbpbSIK_hPX1-KMWS9NdjqgO6r6Jq-yNb88NvYMDWFdh1RBUXL_1RnS5PB8AOnzWFQRNoFF99ElWYgsJFvSLzeSR-_-C1qOf1ra=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJBElNOSbLguud54KPtrB8GRKGLJDC-bJ8XBuBuOH2aimTJrjxKTtv2N7Ox5b82LHp4HssNDAFmGgW9P0Xx09MNi92N3l-5jicP_KxAdEZbN6SbCYFtnmgg3qeNHS_KoOBDrK3-FzY5A55=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJBElNOSbLguud54KPtrB8GRKGLJDC-bJ8XBuBuOH2aimTJrjxKTtv2N7Ox5b82LHp4HssNDAFmGgW9P0Xx09MNi92N3l-5jicP_KxAdEZbN6SbCYFtnmgg3qeNHS_KoOBDrK3-FzY5A55=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhW6nBbGNpnvTOjoAOAIyXi9Flqm6axc4vqtfpFfFRcGSOPGI1pZTmOvb1-S0r6tK5OZw5gKU-QN8JidTujC2_RZEJGaNIAR2lBp6MMqv3J1eDKK6uL50Poy_m8d8y7mBA-uk39bOeSNoO=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhW6nBbGNpnvTOjoAOAIyXi9Flqm6axc4vqtfpFfFRcGSOPGI1pZTmOvb1-S0r6tK5OZw5gKU-QN8JidTujC2_RZEJGaNIAR2lBp6MMqv3J1eDKK6uL50Poy_m8d8y7mBA-uk39bOeSNoO=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6dhbQyBChJxCo2zlAgpDLQRSueuM57jrQdop1btyuAZmV9zYeOmL2H-W6_Ao1fh7BDRoRtWe6pdssSG3q68cd_-jyJNIwNmZth0mJDAbcKs53ZG_ehNxWV3rGWKJWPcQr-0DvPSDvKXc=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6dhbQyBChJxCo2zlAgpDLQRSueuM57jrQdop1btyuAZmV9zYeOmL2H-W6_Ao1fh7BDRoRtWe6pdssSG3q68cd_-jyJNIwNmZth0mJDAbcKs53ZG_ehNxWV3rGWKJWPcQr-0DvPSDvKXc=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmA2GcD7PsNoNOwpPWZ8IHFrSQBw1rUrtPSE3Ei5vzDS5o54bz7FBaPeGtvllClRIMSNxyMX50bC2aMelKj_tk8SFU8Whc9z2BmpSUccdXs39Y-t52BnOAdlk65IfM81ynRHyMdPzCX67XU=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmA2GcD7PsNoNOwpPWZ8IHFrSQBw1rUrtPSE3Ei5vzDS5o54bz7FBaPeGtvllClRIMSNxyMX50bC2aMelKj_tk8SFU8Whc9z2BmpSUccdXs39Y-t52BnOAdlk65IfM81ynRHyMdPzCX67XU=s10000"
+                }
+            ],
+            "overall_rating": 3.6,
+            "reviews": 258,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 109
+                },
+                {
+                    "stars": 4,
+                    "count": 41
+                },
+                {
+                    "stars": 3,
+                    "count": 40
+                },
+                {
+                    "stars": 2,
+                    "count": 22
+                },
+                {
+                    "stars": 1,
+                    "count": 46
+                }
+            ],
+            "location_rating": 4.2,
+            "reviews_breakdown": [
+                {
+                    "name": "Property",
+                    "description": "Property",
+                    "total_mentioned": 55,
+                    "positive": 35,
+                    "negative": 15,
+                    "neutral": 5,
+                    "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChoI2Kfm-qnc7-ruARoNL2cvMTF2NDhydmRtaxAB"
+                },
+                {
+                    "name": "Dining",
+                    "description": "Food and Beverage",
+                    "total_mentioned": 17,
+                    "positive": 11,
+                    "negative": 3,
+                    "neutral": 3,
+                    "category_token": "2aMhPHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoq4zKXzLzMvHQAKAwO6A",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=2aMhPHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoq4zKXzLzMvHQAKAwO6A&engine=google_hotels_reviews&hl=en&property_token=ChoI2Kfm-qnc7-ruARoNL2cvMTF2NDhydmRtaxAB"
+                },
+                {
+                    "name": "Service",
+                    "description": "Service",
+                    "total_mentioned": 42,
+                    "positive": 29,
+                    "negative": 12,
+                    "neutral": 1,
+                    "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChoI2Kfm-qnc7-ruARoNL2cvMTF2NDhydmRtaxAB"
+                },
+                {
+                    "name": "Nature",
+                    "description": "Nature and outdoor activities",
+                    "total_mentioned": 18,
+                    "positive": 9,
+                    "negative": 5,
+                    "neutral": 4,
+                    "category_token": "3xjAEHica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmoxwzKINAAIXRQw",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=3xjAEHica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmoxwzKINAAIXRQw&engine=google_hotels_reviews&hl=en&property_token=ChoI2Kfm-qnc7-ruARoNL2cvMTF2NDhydmRtaxAB"
+                },
+                {
+                    "name": "Location",
+                    "description": "Location",
+                    "total_mentioned": 17,
+                    "positive": 9,
+                    "negative": 3,
+                    "neutral": 5,
+                    "category_token": "xyUYpHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cAZwEAzlYM3Q",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=xyUYpHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cAZwEAzlYM3Q&engine=google_hotels_reviews&hl=en&property_token=ChoI2Kfm-qnc7-ruARoNL2cvMTF2NDhydmRtaxAB"
+                },
+                {
+                    "name": "Cleanliness",
+                    "description": "Cleanliness",
+                    "total_mentioned": 21,
+                    "positive": 13,
+                    "negative": 8,
+                    "neutral": 0,
+                    "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChoI2Kfm-qnc7-ruARoNL2cvMTF2NDhydmRtaxAB"
+                }
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoI2Kfm-qnc7-ruARoNL2cvMTF2NDhydmRtaxAB",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoI2Kfm-qnc7-ruARoNL2cvMTF2NDhydmRtaxAB"
+        },
+        {
+            "type": "hotel",
+            "name": "Collection O by OYO Gandhi Ghat Formerly Sai Resorts",
+            "link": "https://www.oyorooms.com/300401/",
+            "property_token": "ChoI-YKNmd-stYirARoNL2cvMTF5Y2hibHBqORAB",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChoI-YKNmd-stYirARoNL2cvMTF5Y2hibHBqORAB&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.7998875,
+                "longitude": 85.82508969999999
+            },
+            "check_in_time": "2:00 PM",
+            "rate_per_night": {
+                "lowest": "₹2,449",
+                "extracted_lowest": 2449,
+                "before_taxes_fees": "₹2,449",
+                "extracted_before_taxes_fees": 2449
+            },
+            "total_rate": {
+                "lowest": "₹2,449",
+                "extracted_lowest": 2449,
+                "before_taxes_fees": "₹2,449",
+                "extracted_before_taxes_fees": 2449
+            },
+            "nearby_places": [
+                {
+                    "name": "Golden Beach",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "10 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 27 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Bhojohori Manna",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "7 min"
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWndyotQ01Mv1SwmL7z6kE08ny1R2KZA13YkbSj1Y9EywR7FOHqKQfDuWKkz14YkYckXbMWX3zrpfyNX6ZJdTlkT7G8Z3WzvV7kURE6J2y2EJt2GAZQZ32XVuNRoxVYgB_uSBWsQLJ89GocF=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWndyotQ01Mv1SwmL7z6kE08ny1R2KZA13YkbSj1Y9EywR7FOHqKQfDuWKkz14YkYckXbMWX3zrpfyNX6ZJdTlkT7G8Z3WzvV7kURE6J2y2EJt2GAZQZ32XVuNRoxVYgB_uSBWsQLJ89GocF=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnuXaWPDWtaECXSItQV6Vsr3Cxc2D1iK5EKnlU64RRVQUcxh1baCqNxo1hEqRYIKBLDaWMS-PCrb04oK4tDLp3m8Rg5mDm1EWEFA3t2EvU8X_vjU9_0H359yanEgw5QfmBqNOouEbfs8lK4=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnuXaWPDWtaECXSItQV6Vsr3Cxc2D1iK5EKnlU64RRVQUcxh1baCqNxo1hEqRYIKBLDaWMS-PCrb04oK4tDLp3m8Rg5mDm1EWEFA3t2EvU8X_vjU9_0H359yanEgw5QfmBqNOouEbfs8lK4=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmFkYwKAc60niZtbfOpS2iXX3Nx-gQKd33Gd9LpdKYSmTNZTkn1YsdLWToPgX7DAQFpX6I-XUkx3keJXtJ02I2XxoKVcUk9sqpGg9-IRUYZghrM5F_cePwK9q-MSW29GcN9nE1Jtx3-1Vvr=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmFkYwKAc60niZtbfOpS2iXX3Nx-gQKd33Gd9LpdKYSmTNZTkn1YsdLWToPgX7DAQFpX6I-XUkx3keJXtJ02I2XxoKVcUk9sqpGg9-IRUYZghrM5F_cePwK9q-MSW29GcN9nE1Jtx3-1Vvr=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMMzoVwIBsaznvQS02i_fLfpSMFASFzTFwslm5A2cpwcIa77IJUUFcBRSPW_BxpkAta0Mp-qkMzRCh1IobZJJmAGcafjBDfPVbK65jZh6qULUEuXp6Q4rFd5mX3RXPWtXlxnqI7M3zbPA=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMMzoVwIBsaznvQS02i_fLfpSMFASFzTFwslm5A2cpwcIa77IJUUFcBRSPW_BxpkAta0Mp-qkMzRCh1IobZJJmAGcafjBDfPVbK65jZh6qULUEuXp6Q4rFd5mX3RXPWtXlxnqI7M3zbPA=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlu5Ky6SW-c016ZKD5i2h5yzM-daM1N9JYlGGEeYLTv_mtrY-SnNEbk6AJeIhVsu7qzK_Ydu2NXHQmc8jbEUEEJEoC2o8l0dktI3IhQYrj0sGyOTxxV80B5y2Bhx2cHQXrcabCQtCj6Dbc=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlu5Ky6SW-c016ZKD5i2h5yzM-daM1N9JYlGGEeYLTv_mtrY-SnNEbk6AJeIhVsu7qzK_Ydu2NXHQmc8jbEUEEJEoC2o8l0dktI3IhQYrj0sGyOTxxV80B5y2Bhx2cHQXrcabCQtCj6Dbc=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkyMEWsshFLKBDrr2o13-Ec3I2nv-aDUmM-Rv669cQBYt42Y4VbqaPgWTWnr9FBPLzMBirMMjGI3-ia7h4w75G8fZOEU3UFANLJFjkdurasoY44c0a6rWEMu3PZprUCKL6mjkfcsyuEFrS=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkyMEWsshFLKBDrr2o13-Ec3I2nv-aDUmM-Rv669cQBYt42Y4VbqaPgWTWnr9FBPLzMBirMMjGI3-ia7h4w75G8fZOEU3UFANLJFjkdurasoY44c0a6rWEMu3PZprUCKL6mjkfcsyuEFrS=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk2gd9wkehuRUHD-zFGlCHwJ650jNb25gnpdGBl6sInrWE2rFMNTHQv2R1pKp6O2YcWtkb7J2Pthn8r9vJT3kUwg254aXAzgqidKdwHcw5RVndvBKxgerjgqJ8hDnjZCJ3s3_CIu0Z7fwc=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk2gd9wkehuRUHD-zFGlCHwJ650jNb25gnpdGBl6sInrWE2rFMNTHQv2R1pKp6O2YcWtkb7J2Pthn8r9vJT3kUwg254aXAzgqidKdwHcw5RVndvBKxgerjgqJ8hDnjZCJ3s3_CIu0Z7fwc=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk1be0U85tFDlixTxo_51u8BAlzY9gn0j7i2rLGFwpENCAY8s2zJ1MPI5YulWqfstR1PyFQN2KzTwYaU0jPgIYmCLIYEqc4F6ft5CvjR7IUEESQSav1QZnNkaD0c3ctAQUmMboe5jkHnlI=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk1be0U85tFDlixTxo_51u8BAlzY9gn0j7i2rLGFwpENCAY8s2zJ1MPI5YulWqfstR1PyFQN2KzTwYaU0jPgIYmCLIYEqc4F6ft5CvjR7IUEESQSav1QZnNkaD0c3ctAQUmMboe5jkHnlI=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTANlrUE1Q43tTHlrusj-wCOfXjkWJMADYXffpJjmZJonixWnZOvZXtURK6N36bxxYivrgjuvYlj8C4UXecCb2vIqTttxWpROOcdfjtmUXFSPvsErzR4M32c_7NO2bCfPqrbTK9tDg89K-=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTANlrUE1Q43tTHlrusj-wCOfXjkWJMADYXffpJjmZJonixWnZOvZXtURK6N36bxxYivrgjuvYlj8C4UXecCb2vIqTttxWpROOcdfjtmUXFSPvsErzR4M32c_7NO2bCfPqrbTK9tDg89K-=s10000"
+                }
+            ],
+            "overall_rating": 3.8,
+            "reviews": 53,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 30
+                },
+                {
+                    "stars": 4,
+                    "count": 5
+                },
+                {
+                    "stars": 3,
+                    "count": 5
+                },
+                {
+                    "stars": 2,
+                    "count": 1
+                },
+                {
+                    "stars": 1,
+                    "count": 12
+                }
+            ],
+            "location_rating": 4.4,
+            "reviews_breakdown": [
+                {
+                    "name": "Cleanliness",
+                    "description": "Cleanliness",
+                    "total_mentioned": 6,
+                    "positive": 1,
+                    "negative": 5,
+                    "neutral": 0,
+                    "category_token": "3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M&engine=google_hotels_reviews&hl=en&property_token=ChoI-YKNmd-stYirARoNL2cvMTF5Y2hibHBqORAB"
+                },
+                {
+                    "name": "Property",
+                    "description": "Property",
+                    "total_mentioned": 12,
+                    "positive": 7,
+                    "negative": 5,
+                    "neutral": 0,
+                    "category_token": "PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU&engine=google_hotels_reviews&hl=en&property_token=ChoI-YKNmd-stYirARoNL2cvMTF5Y2hibHBqORAB"
+                },
+                {
+                    "name": "Location",
+                    "description": "Location",
+                    "total_mentioned": 6,
+                    "positive": 3,
+                    "negative": 2,
+                    "neutral": 1,
+                    "category_token": "xyUYpHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cAZwEAzlYM3Q",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=xyUYpHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cAZwEAzlYM3Q&engine=google_hotels_reviews&hl=en&property_token=ChoI-YKNmd-stYirARoNL2cvMTF5Y2hibHBqORAB"
+                },
+                {
+                    "name": "Nature",
+                    "description": "Nature and outdoor activities",
+                    "total_mentioned": 5,
+                    "positive": 3,
+                    "negative": 1,
+                    "neutral": 1,
+                    "category_token": "3xjAEHica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmoxwzKINAAIXRQw",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=3xjAEHica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmoxwzKINAAIXRQw&engine=google_hotels_reviews&hl=en&property_token=ChoI-YKNmd-stYirARoNL2cvMTF5Y2hibHBqORAB"
+                },
+                {
+                    "name": "Service",
+                    "description": "Service",
+                    "total_mentioned": 8,
+                    "positive": 7,
+                    "negative": 1,
+                    "neutral": 0,
+                    "category_token": "nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw&engine=google_hotels_reviews&hl=en&property_token=ChoI-YKNmd-stYirARoNL2cvMTF5Y2hibHBqORAB"
+                }
+            ],
+            "amenities": [
+                "Wi-Fi",
+                "Kitchen in some rooms",
+                "Full-service laundry",
+                "Smoke-free property"
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoI-YKNmd-stYirARoNL2cvMTF5Y2hibHBqORAB",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoI-YKNmd-stYirARoNL2cvMTF5Y2hibHBqORAB"
+        },
+        {
+            "type": "hotel",
+            "name": "Hotel O Srinath palace",
+            "property_token": "ChoI-bGCpfOagKyqARoNL2cvMTF5ZmdmcDB4NBAB",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChoI-bGCpfOagKyqARoNL2cvMTF5ZmdmcDB4NBAB&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.7977667,
+                "longitude": 85.8062084
+            },
+            "check_out_time": "11:00 AM",
+            "rate_per_night": {
+                "lowest": "₹2,875",
+                "extracted_lowest": 2875,
+                "before_taxes_fees": "₹2,875",
+                "extracted_before_taxes_fees": 2875
+            },
+            "total_rate": {
+                "lowest": "₹2,875",
+                "extracted_lowest": 2875,
+                "before_taxes_fees": "₹2,875",
+                "extracted_before_taxes_fees": 2875
+            },
+            "nearby_places": [
+                {
+                    "name": "Shree Jagannatha Temple Puri",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "8 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 29 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Namaste Bharat A Multi-Cuisine Restaurant",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "4 min"
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XTz670OCt4J5NTnl44sjtA&cb_client=search.estubs.gps&w=287&h=192&yaw=110.66443&pitch=0&thumbfov=100&scale=2",
+                    "original_image": "https://lh5.googleusercontent.com/p/XTz670OCt4J5NTnl44sjtA=s10000"
+                }
+            ],
+            "overall_rating": 4.6,
+            "reviews": 7,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 6
+                },
+                {
+                    "stars": 4,
+                    "count": 0
+                },
+                {
+                    "stars": 3,
+                    "count": 0
+                },
+                {
+                    "stars": 2,
+                    "count": 1
+                },
+                {
+                    "stars": 1,
+                    "count": 0
+                }
+            ],
+            "location_rating": 3.3,
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoI-bGCpfOagKyqARoNL2cvMTF5ZmdmcDB4NBAB",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoI-bGCpfOagKyqARoNL2cvMTF5ZmdmcDB4NBAB"
+        },
+        {
+            "type": "hotel",
+            "name": "HOTEL AAVAAS",
+            "property_token": "ChkI1JCXwb-Fs9pwGg0vZy8xMWh5OXRsM3l4EAE",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChkI1JCXwb-Fs9pwGg0vZy8xMWh5OXRsM3l4EAE&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.7885131,
+                "longitude": 85.797131
+            },
+            "check_in_time": "9:00 AM",
+            "check_out_time": "8:00 AM",
+            "rate_per_night": {
+                "lowest": "₹2,853",
+                "extracted_lowest": 2853,
+                "before_taxes_fees": "₹2,627",
+                "extracted_before_taxes_fees": 2627
+            },
+            "total_rate": {
+                "lowest": "₹2,853",
+                "extracted_lowest": 2853,
+                "before_taxes_fees": "₹2,627",
+                "extracted_before_taxes_fees": 2627
+            },
+            "deal": "16% less than usual",
+            "deal_description": "Deal",
+            "nearby_places": [
+                {
+                    "name": "Swargadwar Sea Beach",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "9 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 25 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "The Sea Fork",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "7 min"
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn4dBB7ksGGOqi0UhT_YrZ2qzWUQgHzvuq7pMmm4Bi7pDyuXSE_T8FeTADPEDVYBPFNbRaa0mnicvFUaoG0UzaXR0jsUzSOKkGfEKUhFpo_f7JBqdpLDOmrO-9GtMs4vW_XF8KEyAhIc3S5=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn4dBB7ksGGOqi0UhT_YrZ2qzWUQgHzvuq7pMmm4Bi7pDyuXSE_T8FeTADPEDVYBPFNbRaa0mnicvFUaoG0UzaXR0jsUzSOKkGfEKUhFpo_f7JBqdpLDOmrO-9GtMs4vW_XF8KEyAhIc3S5=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/proxy/FcSx2MPCuEbBS2izu51lTQ7j22nN6V4WUhAxb7lRbK0eRkBaCnei5eQZj5TePfOHbIOZJAcX4w4hsoEwU8MwcXXTqXouhsGZf-LDD4DDkhoQISsyCyHiGl0mnGvJw-h82jRb-Y_99frYs_1tdsq_o82Ghj8YBA=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/d0/72/c4/caption.jpg?w=2100&h=1400&s=1"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlo796T6iIshDtI_lrG_G3bU5MlGR5g-7qqyzQxpIdgV9x9mRPHTT7oVeu3VuAs1LSPsrnNtczO8T3jBYtl82vncLIX9VEA8oIR6oXl_UOtKnwFvdPlaiEqPodUYzBiexq2Zkgvf6BBocc=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlo796T6iIshDtI_lrG_G3bU5MlGR5g-7qqyzQxpIdgV9x9mRPHTT7oVeu3VuAs1LSPsrnNtczO8T3jBYtl82vncLIX9VEA8oIR6oXl_UOtKnwFvdPlaiEqPodUYzBiexq2Zkgvf6BBocc=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWne4YIDTdSdbMDu_z_XbBERyhxLO72HI5OQtABPCaWtA9xfpeujAsGERItPtvWfSz7I-JbXdpQ-yYVzxeNeFqeKbRoMRnmPlC7xhoYTqhkLgxx-3qr_PVeEBNxNPTQiPQg8hAM36NjwKo4=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWne4YIDTdSdbMDu_z_XbBERyhxLO72HI5OQtABPCaWtA9xfpeujAsGERItPtvWfSz7I-JbXdpQ-yYVzxeNeFqeKbRoMRnmPlC7xhoYTqhkLgxx-3qr_PVeEBNxNPTQiPQg8hAM36NjwKo4=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqDU9XGAuKji74GrRD2oUpdwVmpciefsNaRwveXiZEVjmlF8RG7Q_W2LLxivUQMkkJ0r-occ0faagkvX-T6pbciAxjdL-MUmj1QznLE5Cm2J6sPTkKuUBLP9QngLKI4BXjFdOWsQlGDMms=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqDU9XGAuKji74GrRD2oUpdwVmpciefsNaRwveXiZEVjmlF8RG7Q_W2LLxivUQMkkJ0r-occ0faagkvX-T6pbciAxjdL-MUmj1QznLE5Cm2J6sPTkKuUBLP9QngLKI4BXjFdOWsQlGDMms=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/proxy/PxXCRtwNF_dcuI0GBj3BllKyNAbA3KwOm6BWZUPcYsISaNQA7e_6b9K5KniyvEf6jOLYfhAITcS7MuToHwelfl7wb2RcebfGh9aJCW70dtJht7-MgQ14lEwuP73t1cP8chMvgkXgSc15o1IIo9U8TYOG7YQ7zAw=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://images.trvl-media.com/lodging/110000000/109850000/109840400/109840311/558c34e2_z.jpg"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkpVMnqdLXFPW7O-cY3LneqzrTnSItVOoewDpi_60Gro5v3bSZ82zTTVPPuP1bsEVQdJJ7yVzjSY7SiotLKqfMMKmGkK4nspMol0aa33BkM7qucEHg4_f02_m2g-vNV6chhmKbP08DJSwq=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkpVMnqdLXFPW7O-cY3LneqzrTnSItVOoewDpi_60Gro5v3bSZ82zTTVPPuP1bsEVQdJJ7yVzjSY7SiotLKqfMMKmGkK4nspMol0aa33BkM7qucEHg4_f02_m2g-vNV6chhmKbP08DJSwq=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkak5lhv5QLPCS_mXGM2nTQGD5fmAP-ivhWQxZpngD1gr-5zd9QafKeqn84pG9f1T9KA1cnVSTPHjEKvD4SaVMHvdenBxD-fUHxWtb4DhUNpEK3L6EX0UxPlKjPOmHWQAN1FLsn0-R-rE0E=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkak5lhv5QLPCS_mXGM2nTQGD5fmAP-ivhWQxZpngD1gr-5zd9QafKeqn84pG9f1T9KA1cnVSTPHjEKvD4SaVMHvdenBxD-fUHxWtb4DhUNpEK3L6EX0UxPlKjPOmHWQAN1FLsn0-R-rE0E=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLDYwUhFN9Z_2nfS1DNQ_Equz0gmv7qIY57JmaAtobGzP80ueul7Qnbm2IoI_5rtE8u7HaOPuRiaYTxN-T2sB0_QFRJ93Yc4y8yUVN3aLbbrH40NygJ5IG1tMzPpNkryB0RQLgJ0XzOXS1=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLDYwUhFN9Z_2nfS1DNQ_Equz0gmv7qIY57JmaAtobGzP80ueul7Qnbm2IoI_5rtE8u7HaOPuRiaYTxN-T2sB0_QFRJ93Yc4y8yUVN3aLbbrH40NygJ5IG1tMzPpNkryB0RQLgJ0XzOXS1=s10000"
+                }
+            ],
+            "overall_rating": 4.4,
+            "reviews": 301,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 226
+                },
+                {
+                    "stars": 4,
+                    "count": 27
+                },
+                {
+                    "stars": 3,
+                    "count": 9
+                },
+                {
+                    "stars": 2,
+                    "count": 7
+                },
+                {
+                    "stars": 1,
+                    "count": 32
+                }
+            ],
+            "location_rating": 2.4,
+            "reviews_breakdown": [
+                {
+                    "name": "Service",
+                    "description": "Service",
+                    "total_mentioned": 60,
+                    "positive": 47,
+                    "negative": 12,
+                    "neutral": 1,
+                    "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChkI1JCXwb-Fs9pwGg0vZy8xMWh5OXRsM3l4EAE"
+                },
+                {
+                    "name": "Property",
+                    "description": "Property",
+                    "total_mentioned": 58,
+                    "positive": 47,
+                    "negative": 10,
+                    "neutral": 1,
+                    "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChkI1JCXwb-Fs9pwGg0vZy8xMWh5OXRsM3l4EAE"
+                },
+                {
+                    "name": "Location",
+                    "description": "Location",
+                    "total_mentioned": 30,
+                    "positive": 21,
+                    "negative": 3,
+                    "neutral": 6,
+                    "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChkI1JCXwb-Fs9pwGg0vZy8xMWh5OXRsM3l4EAE"
+                },
+                {
+                    "name": "Air Conditioning",
+                    "description": "Air conditioning",
+                    "total_mentioned": 9,
+                    "positive": 1,
+                    "negative": 7,
+                    "neutral": 1,
+                    "category_token": "tBbQvXica1yRnFiSmp5fVDl5g2NmkUJyfl5KZklmfl5mXjoDWMQZSQQAyY0S3Q",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=tBbQvXica1yRnFiSmp5fVDl5g2NmkUJyfl5KZklmfl5mXjoDWMQZSQQAyY0S3Q&engine=google_hotels_reviews&hl=en&property_token=ChkI1JCXwb-Fs9pwGg0vZy8xMWh5OXRsM3l4EAE"
+                },
+                {
+                    "name": "Cleanliness",
+                    "description": "Cleanliness",
+                    "total_mentioned": 21,
+                    "positive": 19,
+                    "negative": 1,
+                    "neutral": 1,
+                    "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChkI1JCXwb-Fs9pwGg0vZy8xMWh5OXRsM3l4EAE"
+                },
+                {
+                    "name": "Bathroom",
+                    "description": "Bathroom and toiletries",
+                    "total_mentioned": 10,
+                    "positive": 5,
+                    "negative": 4,
+                    "neutral": 1,
+                    "category_token": "CStECHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxwwqYBAC6uRKp",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=CStECHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxwwqYBAC6uRKp&engine=google_hotels_reviews&hl=en&property_token=ChkI1JCXwb-Fs9pwGg0vZy8xMWh5OXRsM3l4EAE"
+                }
+            ],
+            "amenities": [
+                "Free Wi-Fi",
+                "Free parking",
+                "Air conditioning",
+                "Beach access",
+                "Restaurant",
+                "Airport shuttle",
+                "Accessible"
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI1JCXwb-Fs9pwGg0vZy8xMWh5OXRsM3l4EAE",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI1JCXwb-Fs9pwGg0vZy8xMWh5OXRsM3l4EAE"
+        },
+        {
+            "type": "hotel",
+            "name": "Townhouse by OYO Puri Sea Beach Formerly Shri Jagannath Homestay",
+            "link": "https://www.oyorooms.com/288739/",
+            "property_token": "ChkI7q3OnfPayfgDGg0vZy8xMXd3N3B0cjlkEAE",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChkI7q3OnfPayfgDGg0vZy8xMXd3N3B0cjlkEAE&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.795209,
+                "longitude": 85.8018194
+            },
+            "check_in_time": "12:00 PM",
+            "check_out_time": "11:00 AM",
+            "rate_per_night": {
+                "lowest": "₹3,006",
+                "extracted_lowest": 3006,
+                "before_taxes_fees": "₹2,648",
+                "extracted_before_taxes_fees": 2648
+            },
+            "total_rate": {
+                "lowest": "₹3,006",
+                "extracted_lowest": 3006,
+                "before_taxes_fees": "₹2,648",
+                "extracted_before_taxes_fees": 2648
+            },
+            "nearby_places": [
+                {
+                    "name": "Swargadwar Sea Beach",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "10 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 30 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Namaste Bharat A Multi-Cuisine Restaurant",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "7 min"
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkj6qa5nXv_mW7Rq-0Chi7AxRLpgKkOMigZw-Pa_sH4NjRlpW86hj-CVKC59cAqHtKA8LwpDCzgpz0znmwbCO8vN6rbkqTFKTaSeXtHf4usqMV7d8TzSsdqNTVJi2VZ6eZAbai4DY3LAw5s=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkj6qa5nXv_mW7Rq-0Chi7AxRLpgKkOMigZw-Pa_sH4NjRlpW86hj-CVKC59cAqHtKA8LwpDCzgpz0znmwbCO8vN6rbkqTFKTaSeXtHf4usqMV7d8TzSsdqNTVJi2VZ6eZAbai4DY3LAw5s=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIQ5hJFTgwuo9S7qJgxQ4IZ8WX5fLphtGcJAtl-23V9MROvefamkNFZaKoFIk5ZDB7-ndCeJtDqm2HFtLfpgWqCv6iwN0iPQZLGZEAHGkWXZOIhPPlbdEEZ02lTL5qZ3rQg1nBEKeYGf7F=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIQ5hJFTgwuo9S7qJgxQ4IZ8WX5fLphtGcJAtl-23V9MROvefamkNFZaKoFIk5ZDB7-ndCeJtDqm2HFtLfpgWqCv6iwN0iPQZLGZEAHGkWXZOIhPPlbdEEZ02lTL5qZ3rQg1nBEKeYGf7F=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlUT-pChGzRq1eCVDhPc8J2_tsmC-4grDVBxdRIIAWSxq9QX3LvhzANnxAgmS8sCGdPuYuhRjkNIWbuH5_s0QqVVEEB3Z-M4E0f_gGaf05oMjutETDOnoTcvpAfwvjNA0c7fVPmCSM4Y6RY=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlUT-pChGzRq1eCVDhPc8J2_tsmC-4grDVBxdRIIAWSxq9QX3LvhzANnxAgmS8sCGdPuYuhRjkNIWbuH5_s0QqVVEEB3Z-M4E0f_gGaf05oMjutETDOnoTcvpAfwvjNA0c7fVPmCSM4Y6RY=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0gX5zBSvvmAO2W1VJMkuuN5ZwVyNr2PPUiihsHYL_sEYrOeXmvISPmFrOOMNQXpQFfQMWWMu71429OLy2X_Sg2qkcqJ4XhX3G-pTsWT6xwvtuG69KzwLeCXirzUlY81FBzOABgPhxrlNL=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0gX5zBSvvmAO2W1VJMkuuN5ZwVyNr2PPUiihsHYL_sEYrOeXmvISPmFrOOMNQXpQFfQMWWMu71429OLy2X_Sg2qkcqJ4XhX3G-pTsWT6xwvtuG69KzwLeCXirzUlY81FBzOABgPhxrlNL=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnsO1ceMk-8V5L1fk8RtpcoivfU0HIUXvDZ5GPBm4f-F_b8ZzklJgk-sxIxZ85_82aMjc3V-qNsxX8cjjSzf0gU-Q2TnrnClvGAJfY82SiTcQ4pYTHNPxGeGQf6n4MR7OKb7ZTOyUOPw3BR=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnsO1ceMk-8V5L1fk8RtpcoivfU0HIUXvDZ5GPBm4f-F_b8ZzklJgk-sxIxZ85_82aMjc3V-qNsxX8cjjSzf0gU-Q2TnrnClvGAJfY82SiTcQ4pYTHNPxGeGQf6n4MR7OKb7ZTOyUOPw3BR=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTMhUH_I2KnQyjsJKWuYKgvvC99xpcy-a7XoUH8ey1fhs-mgHl9CH96Lwk9H5X1HQVKALSWTEJZ4tyhSNfZRBGxWlXRenqZF4PmhDOB6eaJv6C7nb3xWHDLlT74AONiDL5Kea4Ru1x7kU=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTMhUH_I2KnQyjsJKWuYKgvvC99xpcy-a7XoUH8ey1fhs-mgHl9CH96Lwk9H5X1HQVKALSWTEJZ4tyhSNfZRBGxWlXRenqZF4PmhDOB6eaJv6C7nb3xWHDLlT74AONiDL5Kea4Ru1x7kU=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkdfVXOYqUt-PD583dSy1fQR6yiFVJIOxb1dz2laY76hayF2SoMH2UUiaxx6fMKWLgqKqgO4MyfhiVWu5vTEHbJo4-saIfp58AR3779sKyIUhmkIrzXX02u3JHPBTsMYBa0czgm0WoG56jl=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkdfVXOYqUt-PD583dSy1fQR6yiFVJIOxb1dz2laY76hayF2SoMH2UUiaxx6fMKWLgqKqgO4MyfhiVWu5vTEHbJo4-saIfp58AR3779sKyIUhmkIrzXX02u3JHPBTsMYBa0czgm0WoG56jl=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWki4KAHCvU0lW4ByxiFyVICUYPehPLbpHe0J_uZymPuavR5xE8kGacivOSoc6PX0eVIDV7_IORKWhxRHxoGzZYQuhZRV2wbfr8uXeugIGSn6IQU4i72l7RpDeO0ONXGIwA11aqtfiOc5oY=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWki4KAHCvU0lW4ByxiFyVICUYPehPLbpHe0J_uZymPuavR5xE8kGacivOSoc6PX0eVIDV7_IORKWhxRHxoGzZYQuhZRV2wbfr8uXeugIGSn6IQU4i72l7RpDeO0ONXGIwA11aqtfiOc5oY=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkzIHnp2KYdYXYxN_zrjMKsTdiUX76nkSaV4P2W6l5aCmPgNkQsCpIqKKzC6KoIIYNQQFRyrZM7vNm_R_ghwpl5r4HRxl8FRwJn0GbcJgzgsPe9P4dOZux25chijSlIyt-kjTzyuk6d2TvC=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkzIHnp2KYdYXYxN_zrjMKsTdiUX76nkSaV4P2W6l5aCmPgNkQsCpIqKKzC6KoIIYNQQFRyrZM7vNm_R_ghwpl5r4HRxl8FRwJn0GbcJgzgsPe9P4dOZux25chijSlIyt-kjTzyuk6d2TvC=s10000"
+                }
+            ],
+            "overall_rating": 4.3,
+            "reviews": 68,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 54
+                },
+                {
+                    "stars": 4,
+                    "count": 2
+                },
+                {
+                    "stars": 3,
+                    "count": 0
+                },
+                {
+                    "stars": 2,
+                    "count": 2
+                },
+                {
+                    "stars": 1,
+                    "count": 10
+                }
+            ],
+            "location_rating": 2.9,
+            "reviews_breakdown": [
+                {
+                    "name": "Service",
+                    "description": "Service",
+                    "total_mentioned": 8,
+                    "positive": 7,
+                    "negative": 1,
+                    "neutral": 0,
+                    "category_token": "nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw&engine=google_hotels_reviews&hl=en&property_token=ChkI7q3OnfPayfgDGg0vZy8xMXd3N3B0cjlkEAE"
+                },
+                {
+                    "name": "Property",
+                    "description": "Property",
+                    "total_mentioned": 8,
+                    "positive": 7,
+                    "negative": 1,
+                    "neutral": 0,
+                    "category_token": "PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU&engine=google_hotels_reviews&hl=en&property_token=ChkI7q3OnfPayfgDGg0vZy8xMXd3N3B0cjlkEAE"
+                }
+            ],
+            "amenities": [
+                "Breakfast ($)",
+                "Free Wi-Fi",
+                "Parking",
+                "Room service",
+                "Kitchen in some rooms",
+                "Full-service laundry",
+                "Smoke-free property"
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI7q3OnfPayfgDGg0vZy8xMXd3N3B0cjlkEAE",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI7q3OnfPayfgDGg0vZy8xMXd3N3B0cjlkEAE"
+        },
+        {
+            "type": "hotel",
+            "name": "Hotel Sands Bay",
+            "description": "Simple rooms in an unassuming hotel offering a temple shuttle service, free Wi-Fi & a casual eatery.",
+            "link": "http://www.sandsbay.in/",
+            "property_token": "ChkIxO6lsfWc3ewNGg0vZy8xMWM0MjY3MzZsEAE",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChkIxO6lsfWc3ewNGg0vZy8xMWM0MjY3MzZsEAE&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.798784599999998,
+                "longitude": 85.8243262
+            },
+            "check_in_time": "9:00 AM",
+            "check_out_time": "8:30 AM",
+            "rate_per_night": {
+                "lowest": "₹2,841",
+                "extracted_lowest": 2841,
+                "before_taxes_fees": "₹2,657",
+                "extracted_before_taxes_fees": 2657
+            },
+            "total_rate": {
+                "lowest": "₹2,841",
+                "extracted_lowest": 2841,
+                "before_taxes_fees": "₹2,657",
+                "extracted_before_taxes_fees": 2657
+            },
+            "nearby_places": [
+                {
+                    "name": "Golden Beach",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "7 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 26 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Paanch Phoron Bengali Restaurant",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "5 min"
+                        }
+                    ]
+                }
+            ],
+            "hotel_class": "2-star hotel",
+            "extracted_hotel_class": 2,
+            "images": [
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-b51CkrNuBaUBSS8VQVU29QqWnc5dO_LhQpqutOUySdDDgQrDWz9o419hMv4rATdwWRpkFMov2ssjzmLo5T8My05xxkNXE4jeQgoYw3GwbDaahwJUMxvIWVQym6u_Dk3EslHS1A=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-b51CkrNuBaUBSS8VQVU29QqWnc5dO_LhQpqutOUySdDDgQrDWz9o419hMv4rATdwWRpkFMov2ssjzmLo5T8My05xxkNXE4jeQgoYw3GwbDaahwJUMxvIWVQym6u_Dk3EslHS1A=s10000"
+                },
+                {
+                    "thumbnail": "https://lh6.googleusercontent.com/proxy/l625HQ2hkvhJTkWlHz0Vkxp_LEymOqoaqbQXuZTnowSzwCI8AqqFbhu7jJvTwJB2gg-nD_qAb4B_DM1_28Wcm_h7aJI6ST7MDUq-MVPWMMjeTMoKU9IFuz246-Ukq7gN2ImlgknZcLBYvU31Dugo40MIlCFAXtA=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/3b/8e/82/oyo-26496-hotel-sands.jpg?w=1400&h=1000&s=1"
+                },
+                {
+                    "thumbnail": "https://lh4.googleusercontent.com/proxy/9YZbGIZRvys0iAYDOnKAZfRb328PGs_HgvU7Ikqjwbm1kav18KtCTKvKtCK3AppO0Hh9NibsIXwGVDE7oEd04nPXHpxsocn9Pf9HRmxBidaEcSlXZShnf3sU9lMASNAPkj5ETNge3LsX3pCSMsVsEgRXnhnnJw=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/3b/75/eb/oyo-26496-hotel-sands.jpg?w=1400&h=1000&s=1"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkS7i-lNPSMyGhAW9X4C5o_JwSJfUqyC2DGGUN0yWgnUSvlHfr_zG_Ve8FjXZR7oiVBwSqAi06riao5Ymih33Of-sMZJjz0LW_yvc3L_GU62TFD7HuOJGbxBGO4DSYTrjS5YTpv=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkS7i-lNPSMyGhAW9X4C5o_JwSJfUqyC2DGGUN0yWgnUSvlHfr_zG_Ve8FjXZR7oiVBwSqAi06riao5Ymih33Of-sMZJjz0LW_yvc3L_GU62TFD7HuOJGbxBGO4DSYTrjS5YTpv=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm4BO4B4g7vVQpwvnjUjfP-5rre5wZs-dq3xDGSiDLUGR1EsDwIJ0aY4oof4LNETxJ-tfFboptgaiv6A4J3PLRZemEynMom8KAHLv70Gdqz_sCWcEIv3EB5TvjoItX8iIVCyTT8=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm4BO4B4g7vVQpwvnjUjfP-5rre5wZs-dq3xDGSiDLUGR1EsDwIJ0aY4oof4LNETxJ-tfFboptgaiv6A4J3PLRZemEynMom8KAHLv70Gdqz_sCWcEIv3EB5TvjoItX8iIVCyTT8=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWne7Y7dJ8o5gNqGA_6Nl6B-lkt3zIZ0EhfLIMUnm2EkYVC5iwWoY_apzMm0JLB9pwocGTynFfVtueY-TUZrmXu4wRx14zcPfh4pV91mysPd5B0PGPX65yngcLDORFiZd1m6KAI-kA=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWne7Y7dJ8o5gNqGA_6Nl6B-lkt3zIZ0EhfLIMUnm2EkYVC5iwWoY_apzMm0JLB9pwocGTynFfVtueY-TUZrmXu4wRx14zcPfh4pV91mysPd5B0PGPX65yngcLDORFiZd1m6KAI-kA=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnK6_0jwUU_mZViMbkjrGb4WzmhjtsbIP-wQibP7dpT2pmbLfycpo_j8ogUY3OLVRyUIznL44NQTqG-aqx_rAfQnroiN9TECcNbAyVba1GBGKOO5W2ON1lGwbmPnccBW7TG89BFAg=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnK6_0jwUU_mZViMbkjrGb4WzmhjtsbIP-wQibP7dpT2pmbLfycpo_j8ogUY3OLVRyUIznL44NQTqG-aqx_rAfQnroiN9TECcNbAyVba1GBGKOO5W2ON1lGwbmPnccBW7TG89BFAg=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnx1uOlFjaMajQZscAnrAD3QMt-LnBFG9OP-qawtX4qlQnt20iBwbDcPq29Q51P823gLtZLNhX1wsLd2WXyt-MjD3lLWWr6NGyMDD7GVCA6Pjf7qsT7u3_hhucnHkUkNXykeiK8=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnx1uOlFjaMajQZscAnrAD3QMt-LnBFG9OP-qawtX4qlQnt20iBwbDcPq29Q51P823gLtZLNhX1wsLd2WXyt-MjD3lLWWr6NGyMDD7GVCA6Pjf7qsT7u3_hhucnHkUkNXykeiK8=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9cNbS8sPOgjzOD9j7GjQ-O-T8RlAV51A_sB2hE17j7vh0_6kTH_Ke6_QU_RLPX-oHHnidYGXkhwJx7KN0OtcC7rJ3g-WOk4Oi4H-dYEu6p5PHkeotliYSXogqVPIZLLcXwCnQ=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9cNbS8sPOgjzOD9j7GjQ-O-T8RlAV51A_sB2hE17j7vh0_6kTH_Ke6_QU_RLPX-oHHnidYGXkhwJx7KN0OtcC7rJ3g-WOk4Oi4H-dYEu6p5PHkeotliYSXogqVPIZLLcXwCnQ=s10000"
+                }
+            ],
+            "overall_rating": 3.7,
+            "reviews": 656,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 247
+                },
+                {
+                    "stars": 4,
+                    "count": 167
+                },
+                {
+                    "stars": 3,
+                    "count": 119
+                },
+                {
+                    "stars": 2,
+                    "count": 46
+                },
+                {
+                    "stars": 1,
+                    "count": 77
+                }
+            ],
+            "location_rating": 4.5,
+            "reviews_breakdown": [
+                {
+                    "name": "Nature",
+                    "description": "Nature and outdoor activities",
+                    "total_mentioned": 43,
+                    "positive": 34,
+                    "negative": 3,
+                    "neutral": 6,
+                    "category_token": "2kxK7Hica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmox4zKINAAIZRQx",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=2kxK7Hica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmox4zKINAAIZRQx&engine=google_hotels_reviews&hl=en&property_token=ChkIxO6lsfWc3ewNGg0vZy8xMWM0MjY3MzZsEAE"
+                },
+                {
+                    "name": "Service",
+                    "description": "Service",
+                    "total_mentioned": 82,
+                    "positive": 53,
+                    "negative": 25,
+                    "neutral": 4,
+                    "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChkIxO6lsfWc3ewNGg0vZy8xMWM0MjY3MzZsEAE"
+                },
+                {
+                    "name": "Property",
+                    "description": "Property",
+                    "total_mentioned": 95,
+                    "positive": 66,
+                    "negative": 26,
+                    "neutral": 3,
+                    "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChkIxO6lsfWc3ewNGg0vZy8xMWM0MjY3MzZsEAE"
+                },
+                {
+                    "name": "Cleanliness",
+                    "description": "Cleanliness",
+                    "total_mentioned": 44,
+                    "positive": 30,
+                    "negative": 13,
+                    "neutral": 1,
+                    "category_token": "3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M&engine=google_hotels_reviews&hl=en&property_token=ChkIxO6lsfWc3ewNGg0vZy8xMWM0MjY3MzZsEAE"
+                },
+                {
+                    "name": "Location",
+                    "description": "Location",
+                    "total_mentioned": 36,
+                    "positive": 31,
+                    "negative": 1,
+                    "neutral": 4,
+                    "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChkIxO6lsfWc3ewNGg0vZy8xMWM0MjY3MzZsEAE"
+                },
+                {
+                    "name": "Room",
+                    "description": "Room amenities",
+                    "total_mentioned": 26,
+                    "positive": 7,
+                    "negative": 15,
+                    "neutral": 4,
+                    "category_token": "NVEFkXica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmox0xIQHwDoEQ2I",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=NVEFkXica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmox0xIQHwDoEQ2I&engine=google_hotels_reviews&hl=en&property_token=ChkIxO6lsfWc3ewNGg0vZy8xMWM0MjY3MzZsEAE"
+                }
+            ],
+            "amenities": [
+                "Free breakfast",
+                "Wi-Fi",
+                "Parking",
+                "Pool",
+                "Air conditioning",
+                "Beach access",
+                "Room service",
+                "Kitchen in some rooms",
+                "Airport shuttle",
+                "Full-service laundry",
+                "Kid-friendly"
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIxO6lsfWc3ewNGg0vZy8xMWM0MjY3MzZsEAE",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIxO6lsfWc3ewNGg0vZy8xMWM0MjY3MzZsEAE"
+        },
+        {
+            "type": "hotel",
+            "name": "Radha Krishna Niwas",
+            "property_token": "ChoI4YKbkIaE_J6XARoNL2cvMTF2d3hfNHZmMxAB",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChoI4YKbkIaE_J6XARoNL2cvMTF2d3hfNHZmMxAB&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.8008089,
+                "longitude": 85.82019389999999
+            },
+            "check_in_time": "12:00 PM",
+            "check_out_time": "11:00 AM",
+            "rate_per_night": {
+                "lowest": "₹2,990",
+                "extracted_lowest": 2990,
+                "before_taxes_fees": "₹2,704",
+                "extracted_before_taxes_fees": 2704
+            },
+            "total_rate": {
+                "lowest": "₹2,990",
+                "extracted_lowest": 2990,
+                "before_taxes_fees": "₹2,704",
+                "extracted_before_taxes_fees": 2704
+            },
+            "deal": "33% less than usual",
+            "deal_description": "Great Deal",
+            "nearby_places": [
+                {
+                    "name": "Shree Jagannatha Temple Puri",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "8 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 28 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Surfers Restaurant, Puri",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "7 min"
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkfFXNUo_iCc333cgSHRHAdJTMybyQhtKeyZIxKONc9u1lRBDPGcyMYlJNyKLsfK9NPq5ztSpngSfvmXWilqpkd_Dz3pzI7zrGHr4dJ0o6H8Bf4FkVSgyTd9QW_gf2TU2z1dWv1=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkfFXNUo_iCc333cgSHRHAdJTMybyQhtKeyZIxKONc9u1lRBDPGcyMYlJNyKLsfK9NPq5ztSpngSfvmXWilqpkd_Dz3pzI7zrGHr4dJ0o6H8Bf4FkVSgyTd9QW_gf2TU2z1dWv1=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkl-UCTckfTKdRzEMoPvSM655YobV9Yb0DkF8WlA6gLyhmiKtvtxV_pescm_IcJwDWmnQKAjpJ-DD9bAO0VHfOpNWW3eFbn65szS6L_r1vvuerUarJNFHE6mt12cblsanaQCdLC=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkl-UCTckfTKdRzEMoPvSM655YobV9Yb0DkF8WlA6gLyhmiKtvtxV_pescm_IcJwDWmnQKAjpJ-DD9bAO0VHfOpNWW3eFbn65szS6L_r1vvuerUarJNFHE6mt12cblsanaQCdLC=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnV_Eg2RLVe73oB5umbXdPn111Xrg1rvr1tWbk8eK_fKoRpU3905SMshUAGcHTddc_k9K3QXTrSibxSZGBOFuBE7fF5kUA9nCkXZYjP_CUsc4WAiVTCxrdLRawQIL9mYvxS5Gou=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnV_Eg2RLVe73oB5umbXdPn111Xrg1rvr1tWbk8eK_fKoRpU3905SMshUAGcHTddc_k9K3QXTrSibxSZGBOFuBE7fF5kUA9nCkXZYjP_CUsc4WAiVTCxrdLRawQIL9mYvxS5Gou=s10000"
+                },
+                {
+                    "thumbnail": "https://lh4.googleusercontent.com/proxy/oL5ueXilgk1qFmWhI61FH3qb93IqUyHuWCEtdIXSF0_Vh64m6VdjOb7rBIXMzuj6BF-EMwhqlP_otN1Mgpo7FcRvTWm5LwdIDWAXYCTd5p7YdGoGFAIZE8EM6bF-gQfWdfQK9pEinbR1StKNt5PKOvTeVtrtkA=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://cdn.worldota.net/t/1024x768/content/7a/c2/7ac22bb968dbd8b3d711370bb087f2e98e702edf.JPEG"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsI1-6K9FK5xk1GaAGzIz-m4Vm5_NyE6lyc2Yno7Y2k9Ww2aG9ETuQMpTcihMRD_y44dp4wLi-37EgR4eR_0Gf5BlyWJ60EbMrBtXgIVJsQwK-KwcO10CwdjekrcebKBn0VAFqew=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsI1-6K9FK5xk1GaAGzIz-m4Vm5_NyE6lyc2Yno7Y2k9Ww2aG9ETuQMpTcihMRD_y44dp4wLi-37EgR4eR_0Gf5BlyWJ60EbMrBtXgIVJsQwK-KwcO10CwdjekrcebKBn0VAFqew=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHJiQIKHn2TEnDCPJHewXVoQHJ-hnO26hUGp0o9ioEaXh2LrmpcZVVuP5AP9H3g71dlO7ClL93jKAc_A_w21a-WN7PDTSNlBE6P8UvcOK0wTnw8IzXNPczJVMopwNjhq4qxiynvQ=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHJiQIKHn2TEnDCPJHewXVoQHJ-hnO26hUGp0o9ioEaXh2LrmpcZVVuP5AP9H3g71dlO7ClL93jKAc_A_w21a-WN7PDTSNlBE6P8UvcOK0wTnw8IzXNPczJVMopwNjhq4qxiynvQ=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbptIAOek-cXw8GxRP4zuWGeFyg2sE35xHhX-ENVQzDSISwOdKhipJHmWtbJSCfA083Ni24rJHNZE2UPUF06U8RnSsmBABEVc8HxUfbF3Q7a3AQdatdZGsvMWNhbEJc5HuoKIy=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbptIAOek-cXw8GxRP4zuWGeFyg2sE35xHhX-ENVQzDSISwOdKhipJHmWtbJSCfA083Ni24rJHNZE2UPUF06U8RnSsmBABEVc8HxUfbF3Q7a3AQdatdZGsvMWNhbEJc5HuoKIy=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkvp-owMNvFF-bWfxuxz4P3vq2lqGfAHt-tq9TYzhjr8BZ8c0wXKOaFDfVWK5OOK0nMmSumhxqiMtQZHL5cpvztj6Mf61iNnl-NqQlhfeZE3k-vsRiLqsytVGYtZoBHnHDU9HqvFA=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkvp-owMNvFF-bWfxuxz4P3vq2lqGfAHt-tq9TYzhjr8BZ8c0wXKOaFDfVWK5OOK0nMmSumhxqiMtQZHL5cpvztj6Mf61iNnl-NqQlhfeZE3k-vsRiLqsytVGYtZoBHnHDU9HqvFA=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlt2sMf3BRaW5Ow67cQqSOf8kMxsIIZN7oEKygaKtv68ngXUGnjA2qZehgEJDp8lMxjYOlmmyXhpmRDxMk4Rb3_XeETPEBqL_b5ioL-68yzA7-0P-NnCB4YPPmBLgLZj8t805LW=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlt2sMf3BRaW5Ow67cQqSOf8kMxsIIZN7oEKygaKtv68ngXUGnjA2qZehgEJDp8lMxjYOlmmyXhpmRDxMk4Rb3_XeETPEBqL_b5ioL-68yzA7-0P-NnCB4YPPmBLgLZj8t805LW=s10000"
+                }
+            ],
+            "overall_rating": 4,
+            "reviews": 87,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 57
+                },
+                {
+                    "stars": 4,
+                    "count": 9
+                },
+                {
+                    "stars": 3,
+                    "count": 2
+                },
+                {
+                    "stars": 2,
+                    "count": 1
+                },
+                {
+                    "stars": 1,
+                    "count": 18
+                }
+            ],
+            "location_rating": 4.3,
+            "reviews_breakdown": [
+                {
+                    "name": "Location",
+                    "description": "Location",
+                    "total_mentioned": 6,
+                    "positive": 2,
+                    "negative": 2,
+                    "neutral": 2,
+                    "category_token": "xyUYpHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cAZwEAzlYM3Q",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=xyUYpHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cAZwEAzlYM3Q&engine=google_hotels_reviews&hl=en&property_token=ChoI4YKbkIaE_J6XARoNL2cvMTF2d3hfNHZmMxAB"
+                },
+                {
+                    "name": "Service",
+                    "description": "Service",
+                    "total_mentioned": 11,
+                    "positive": 9,
+                    "negative": 2,
+                    "neutral": 0,
+                    "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChoI4YKbkIaE_J6XARoNL2cvMTF2d3hfNHZmMxAB"
+                },
+                {
+                    "name": "Room",
+                    "description": "Room amenities",
+                    "total_mentioned": 5,
+                    "positive": 3,
+                    "negative": 2,
+                    "neutral": 0,
+                    "category_token": "JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G&engine=google_hotels_reviews&hl=en&property_token=ChoI4YKbkIaE_J6XARoNL2cvMTF2d3hfNHZmMxAB"
+                },
+                {
+                    "name": "Property",
+                    "description": "Property",
+                    "total_mentioned": 5,
+                    "positive": 2,
+                    "negative": 2,
+                    "neutral": 1,
+                    "category_token": "PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU&engine=google_hotels_reviews&hl=en&property_token=ChoI4YKbkIaE_J6XARoNL2cvMTF2d3hfNHZmMxAB"
+                }
+            ],
+            "amenities": [
+                "Free breakfast",
+                "Free Wi-Fi",
+                "Free parking",
+                "Air conditioning",
+                "Restaurant",
+                "Room service",
+                "Kitchen in some rooms",
+                "Full-service laundry",
+                "Smoke-free property"
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoI4YKbkIaE_J6XARoNL2cvMTF2d3hfNHZmMxAB",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoI4YKbkIaE_J6XARoNL2cvMTF2d3hfNHZmMxAB"
+        },
+        {
+            "type": "hotel",
+            "name": "Durene Beach Resort",
+            "link": "https://durenehotels.com/",
+            "property_token": "ChoIqLmu05f01an9ARoNL2cvMTF0M2ZnZzhybRAB",
+            "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=ChoIqLmu05f01an9ARoNL2cvMTF0M2ZnZzhybRAB&q=puri&sort_by=3",
+            "gps_coordinates": {
+                "latitude": 19.7874332,
+                "longitude": 85.79567899999999
+            },
+            "check_in_time": "11:00 AM",
+            "check_out_time": "9:00 AM",
+            "rate_per_night": {
+                "lowest": "₹2,845",
+                "extracted_lowest": 2845,
+                "before_taxes_fees": "₹2,709",
+                "extracted_before_taxes_fees": 2709
+            },
+            "total_rate": {
+                "lowest": "₹2,845",
+                "extracted_lowest": 2845,
+                "before_taxes_fees": "₹2,709",
+                "extracted_before_taxes_fees": 2709
+            },
+            "nearby_places": [
+                {
+                    "name": "Swargadwar Sea Beach",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "9 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "Biju Patnaik International Airport",
+                    "transportations": [
+                        {
+                            "type": "Taxi",
+                            "duration": "1 hr 23 min"
+                        }
+                    ]
+                },
+                {
+                    "name": "The Sea Fork",
+                    "transportations": [
+                        {
+                            "type": "Walking",
+                            "duration": "4 min"
+                        }
+                    ]
+                }
+            ],
+            "images": [
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZW7U2LaMOgpAB0IUzygM4q4MLfn5S9-uImfi8g2PMWS5gHBfaKzKWk6B_0IVETIJI-xFJi5Y2_hzML9snSDOaINhjrkI4LL1ckvz9R70RCcnRkO6zzyHk8mlAbCUMLq5Nwp2L8g=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZW7U2LaMOgpAB0IUzygM4q4MLfn5S9-uImfi8g2PMWS5gHBfaKzKWk6B_0IVETIJI-xFJi5Y2_hzML9snSDOaINhjrkI4LL1ckvz9R70RCcnRkO6zzyHk8mlAbCUMLq5Nwp2L8g=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmxCpUP5XdhCTZQSAQGTcQi6jKy0ACjjX3J9NfOdA3cYy7wXwvJLIXn36v4mtnMLblw9llvV8T_gV0AA_n4v13NCAwI49hHmANm1Z9FsM63h3jwVTmq56BzRKJSt7eO0i7RcuDuy9HKen8=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmxCpUP5XdhCTZQSAQGTcQi6jKy0ACjjX3J9NfOdA3cYy7wXwvJLIXn36v4mtnMLblw9llvV8T_gV0AA_n4v13NCAwI49hHmANm1Z9FsM63h3jwVTmq56BzRKJSt7eO0i7RcuDuy9HKen8=s10000"
+                },
+                {
+                    "thumbnail": "https://lh6.googleusercontent.com/proxy/lrJZphgfJ2KCXO9JyAhZsQh9yHoCLWyupbKrTDNvLQYR7l_quzGh6auIWrfXHpa9bD0QpHmligkcI6AkyLkl4u9UyzBnmvhvkN6e40ZfAimLPfh1YZtkKiay4c0Og7xzkCoIw_s4RInMxEIvCzioSn0sfFrVlw=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/25/9b/87/caption.jpg?w=1900&h=1400&s=1"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbYAnbutoUFue96t5ZyGXDVQ1eiUZWgM97Ob07ywCmSKbu25MCqgApkTkRPdsb2qd1x_gRBQRrwETGu51kYBF0AVDEnt9KqJ0JL-JOTPtJyoFwTM7h_iNKCpApsmoJbpJxTgWE=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbYAnbutoUFue96t5ZyGXDVQ1eiUZWgM97Ob07ywCmSKbu25MCqgApkTkRPdsb2qd1x_gRBQRrwETGu51kYBF0AVDEnt9KqJ0JL-JOTPtJyoFwTM7h_iNKCpApsmoJbpJxTgWE=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkdxHK0XiJ9zBgRuKPzoai95GtcPZSxgUyvkg0AKoY6D3CJ6YAeF2O81ttYjGqI0KmdgHZLwnCpNFpC412xVXZ5FQbmm1L19Z49MYJcRoPcbk-0_sPPWJxX6MaohNkwECBEFEcg=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkdxHK0XiJ9zBgRuKPzoai95GtcPZSxgUyvkg0AKoY6D3CJ6YAeF2O81ttYjGqI0KmdgHZLwnCpNFpC412xVXZ5FQbmm1L19Z49MYJcRoPcbk-0_sPPWJxX6MaohNkwECBEFEcg=s10000"
+                },
+                {
+                    "thumbnail": "https://lh6.googleusercontent.com/proxy/9jrdZ1n4_fX5_sjzWlZANl-kERxy1yuJ_2bwg7aKl4QMjqgROJss8p9q2l-9w6PrQN-tQZVJ1Xb1HcBlg3Fekj59tTiGjTBawFNCluyHiIzzMr8LwJd8fIz3RPop0ym2rN8KlNgUukHmpHWMyStoHgpe4GbiGg=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://images.trvl-media.com/lodging/131000000/130870000/130869300/130869286/6c668fc5_z.jpg"
+                },
+                {
+                    "thumbnail": "https://lh4.googleusercontent.com/proxy/Aw3EItg5cgAOysr9F8f2n4EmUVs2Sj6MDM43Sb7T1qAyRH-jSOW4f5vmuT2VNTokqPNTppcq1htNkKCdACv8AH_VFaGAbzGfmnTTYN5iZ6xYPx8UbwrNTYb8sFdJEkmrH_VVR6AvgROlxmaDv-wo90I4ovjFnhc=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://images.trvl-media.com/lodging/131000000/130870000/130869300/130869286/eb451f77_z.jpg"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0qvPyuqyozpISlUPlIMRvkaF9y21kvgjZSH-0iZbQXp6hXxjpxW1GmIHlYa4THfshL6DB8aI6kzD7oU3Jp-2FW5LVTYSGLPuMp3YvEOzZAl0EIJR2anC4KpV4foVmr1xHfQZw_A=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0qvPyuqyozpISlUPlIMRvkaF9y21kvgjZSH-0iZbQXp6hXxjpxW1GmIHlYa4THfshL6DB8aI6kzD7oU3Jp-2FW5LVTYSGLPuMp3YvEOzZAl0EIJR2anC4KpV4foVmr1xHfQZw_A=s10000"
+                },
+                {
+                    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkGsIboepSD0Iw_pAY-nJtd-dPG3O_Un2rU9fb2GfN0i1MCtz4J2KDh4kQ-36tGMsPYjjIgtfUQBr0IvuAnU6WLiwEJZRIRZhWJSbWM6cZVvik1eWC_7clZTbUg5rh2G0DxuUsLiw=s287-w287-h192-n-k-no-v1",
+                    "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkGsIboepSD0Iw_pAY-nJtd-dPG3O_Un2rU9fb2GfN0i1MCtz4J2KDh4kQ-36tGMsPYjjIgtfUQBr0IvuAnU6WLiwEJZRIRZhWJSbWM6cZVvik1eWC_7clZTbUg5rh2G0DxuUsLiw=s10000"
+                }
+            ],
+            "overall_rating": 4.5,
+            "reviews": 801,
+            "ratings": [
+                {
+                    "stars": 5,
+                    "count": 595
+                },
+                {
+                    "stars": 4,
+                    "count": 116
+                },
+                {
+                    "stars": 3,
+                    "count": 32
+                },
+                {
+                    "stars": 2,
+                    "count": 14
+                },
+                {
+                    "stars": 1,
+                    "count": 44
+                }
+            ],
+            "location_rating": 2.3,
+            "reviews_breakdown": [
+                {
+                    "name": "Breakfast",
+                    "description": "Breakfast",
+                    "total_mentioned": 56,
+                    "positive": 49,
+                    "negative": 3,
+                    "neutral": 4,
+                    "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChoIqLmu05f01an9ARoNL2cvMTF0M2ZnZzhybRAB"
+                },
+                {
+                    "name": "Service",
+                    "description": "Service",
+                    "total_mentioned": 171,
+                    "positive": 143,
+                    "negative": 23,
+                    "neutral": 5,
+                    "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChoIqLmu05f01an9ARoNL2cvMTF0M2ZnZzhybRAB"
+                },
+                {
+                    "name": "Dining",
+                    "description": "Food and Beverage",
+                    "total_mentioned": 75,
+                    "positive": 60,
+                    "negative": 12,
+                    "neutral": 3,
+                    "category_token": "2aMhPHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoq4zKXzLzMvHQAKAwO6A",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=2aMhPHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoq4zKXzLzMvHQAKAwO6A&engine=google_hotels_reviews&hl=en&property_token=ChoIqLmu05f01an9ARoNL2cvMTF0M2ZnZzhybRAB"
+                },
+                {
+                    "name": "Nature",
+                    "description": "Nature and outdoor activities",
+                    "total_mentioned": 64,
+                    "positive": 51,
+                    "negative": 4,
+                    "neutral": 9,
+                    "category_token": "2kxK7Hica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmox4zKINAAIZRQx",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=2kxK7Hica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmox4zKINAAIZRQx&engine=google_hotels_reviews&hl=en&property_token=ChoIqLmu05f01an9ARoNL2cvMTF0M2ZnZzhybRAB"
+                },
+                {
+                    "name": "Property",
+                    "description": "Property",
+                    "total_mentioned": 132,
+                    "positive": 108,
+                    "negative": 15,
+                    "neutral": 9,
+                    "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChoIqLmu05f01an9ARoNL2cvMTF0M2ZnZzhybRAB"
+                },
+                {
+                    "name": "Cleanliness",
+                    "description": "Cleanliness",
+                    "total_mentioned": 53,
+                    "positive": 37,
+                    "negative": 14,
+                    "neutral": 2,
+                    "category_token": "3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M",
+                    "serpapi_link": "https://serpapi.com/search.json?category_token=3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M&engine=google_hotels_reviews&hl=en&property_token=ChoIqLmu05f01an9ARoNL2cvMTF0M2ZnZzhybRAB"
+                }
+            ],
+            "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIqLmu05f01an9ARoNL2cvMTF0M2ZnZzhybRAB",
+            "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIqLmu05f01an9ARoNL2cvMTF0M2ZnZzhybRAB"
+        }
+    ],
+    "serpapi_pagination": {
+        "current_from": 1,
+        "current_to": 18,
+        "next_page_token": "CBI=",
+        "next": "https://serpapi.com/search.json?adults=2&check_in_date=2026-07-18&check_out_date=2026-07-19&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&next_page_token=CBI%3D&q=puri&sort_by=3"
+    }
+}

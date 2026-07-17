@@ -1,4 +1,4 @@
-from typing import List, Optional, TypedDict
+from typing import Any, Dict, List, Optional, TypedDict
 
 from pydantic import BaseModel, Field
 
@@ -10,6 +10,38 @@ class Attraction(TypedDict):
     address:str
     latitude:float
     longitude:float
+
+class GPSCoordinates(TypedDict, total=False):
+    latitude: float
+    longitude: float
+
+class RatePerNight(TypedDict, total=False):
+    lowest: str
+    extracted_lowest: int # Added this based on your earlier filtering logic!
+
+class HotelImage(TypedDict, total=False):
+    thumbnail: str
+
+class ReviewBreakdown(TypedDict, total=False):
+    name: str
+    description: str
+    total_mentioned: int
+    positive: int
+    negative: int
+
+# 2. Define the main Hotel state
+class Hotel(TypedDict, total=False):
+    type: str
+    name: str
+    link: str
+    gps_coordinates: GPSCoordinates
+    rate_per_night: RatePerNight
+    total_rate: Dict[str, Any] 
+    images: List[HotelImage] 
+    reviews_breakdown: List[ReviewBreakdown]
+    serpapi_google_hotels_reviews_link: str
+    serpapi_google_hotels_photos_link: str
+
 
 class MapsState(TypedDict):
 
@@ -23,7 +55,7 @@ class MapsState(TypedDict):
 
     messages: list
     finalPlanning: list
-    hotels: list
+    hotels: List[Hotel]
 
 class TripStateExtractor(BaseModel):
     """Extracts trip details from the user's conversation."""
