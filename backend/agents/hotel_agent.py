@@ -8,15 +8,16 @@ class HotelAgent:
         
         try:
             budget = int(state.get("budget", 0))
+            tripDays=int(state.get("trip_days",0))
         except ValueError:
             budget = 0
             
-        max_budget = budget // 2 
+        max_budget = budget // tripDays
 
         print(f"--- MOCK API: Finding hotels for {destination} under ₹{max_budget} ---")
 
         # 2. Call the utility function to do the heavy lifting
-        top_5_hotels = fetch_mock_hotels(destination, max_budget)
+        top_5_hotels = fetch_mock_hotels(state,destination, max_budget)
         print(f"hotels: {top_5_hotels}")
         # 3. Format the final output message
         if not top_5_hotels:

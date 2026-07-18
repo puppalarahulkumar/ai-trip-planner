@@ -1,17 +1,33 @@
 import json
+import serpapi
+from datetime import datetime,timedelta
+from dotenv import load_dotenv
+import os
+from agents.state import MapsState
 
-def fetch_mock_hotels(destination: str, max_budget: int):
+SERPAPI_KEY=os.getenv("SERPAPI_KEY")
+
+def fetch_mock_hotels(state:MapsState,destination: str, max_budget: int):
     """Reads from a local JSON file to return top hotels within budget."""
     
-    # Updated to your specific path
-    file_path = "agents/tempData/puri_hotel.json"
     
-    try:
-        with open(file_path, "r", encoding="utf-8") as f:
-            response_data = json.load(f)
-    except FileNotFoundError:
-        print(f"Error: Could not find {file_path}")
-        return []
+    current_time = datetime.now()
+    future_date=current_time+timedelta(2)
+    checkOutDate=future_date+timedelta(int(state.get("trip_days")))
+    
+    client = serpapi.Client(api_key=SERPAPI_KEY)
+    results=client.search({
+    "engine": "google_hotels",
+    "q": destination,
+    "hl": "en",
+    "gl": "in",
+    "check_in_date": "2026-07-18",
+    "check_out_date": "2026-07-24",
+    "currency": "INR",
+    "sort_by": "3"
+    })
+
+    response_data = dict(results)
 
     raw_hotels = response_data.get("properties", [])
     filtered_hotels = []

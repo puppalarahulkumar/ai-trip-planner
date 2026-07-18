@@ -114,7 +114,7 @@ class IntakeAgent:
         }
     
     def last_message(state:MapsState):
-        return {"messages": state.get("messages", []) + ["Thank you for providing the details. We will now proceed to plan your trip!"]}
+        return {"messages": state.get("messages", []) + ["Thank you for providing the details. Shall we now proceed to plan your trip!?[e.g. 'Okay','yes']"]}
     
     agent=StateGraph(MapsState)
 

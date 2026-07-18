@@ -54,8 +54,7 @@ class MapsAgent:
         attractions = state.get("attractions", [])
         hotels = state.get("hotels", [])
 
-        # 2. Format the data so the LLM can read it easily
-        # We just extract the names to save tokens and keep the LLM focused
+
         attraction_names = [place['name'] for place in attractions]
         hotel_names = [hotel['name'] for hotel in hotels]
 
